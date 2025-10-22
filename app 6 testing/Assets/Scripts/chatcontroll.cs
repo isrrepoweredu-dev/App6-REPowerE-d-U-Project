@@ -1,15 +1,16 @@
 ﻿using System.Collections;
-using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
+using UnityEngine.UIElements;
 using UnityEngine.UI;
+using TMPro;
+using Image = UnityEngine.UI.Image;
 
 public class chatcontroll : MonoBehaviour
 {
     [Header("UI References")]
     public GameObject dialoguePanel;
     public TextMeshProUGUI dialogueText;
-    public Button nextButton;
+    public UnityEngine.UI.Button nextButton;
     public TextMeshProUGUI nextButtonText;
     public GameObject imagePanel;
     public Image imageOnPanel;
@@ -20,6 +21,19 @@ public class chatcontroll : MonoBehaviour
     public Material normalACUnitMaterial;
     public Material normalTubesMaterial;
 
+    public Material normalOut1;
+    public Material normalOut2;
+    public Material normalOut3;
+    public Material normalGrille1;
+    public Material normalGrille2;
+    public Material normalGrille3;
+    public Material normalGrille4;
+    public Material normalFan;
+    public Material normalMotorFan;
+    public Material normalHeats;
+    public Material normalCompressor;
+    public Material normalCapacitor;
+
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f;
 
@@ -29,6 +43,7 @@ public class chatcontroll : MonoBehaviour
 
     [Header("Images to display")]
     public Image[] imagesToDisplay;
+    public GameObject panelimages;
 
     private int currentDialogueIndex = 0;
     private bool isTyping = false;
@@ -68,26 +83,77 @@ public class chatcontroll : MonoBehaviour
         }
 
         // ✅ Trigger side-effects immediately when a dialogue starts
-        if (index == 2)
+        //if (index == 2)
+        //{
+        //    HighlightHeatpump("heatpump"); // highlight before the typing begins
+        //    panelimages.SetActive(true);  // Make the toggler object active
+        //    if (imagesToDisplay.Length > 0)
+        //    {
+        //        imagesToDisplay[0].gameObject.SetActive(true);  // Show the first image
+        //    }
+        //}
+
+        if(index == 4)
         {
-            HighlightHeatpump("heatpump"); // highlight before the typing begins
+            HighlightHeatpump("out1");
+            HighlightHeatpump("out2");
+            HighlightHeatpump("out3");
         }
 
-        if (index == 4)
+        if (index == 6)
         {
-            HighlightHeatpump("acunit"); // highlight before the typing begins
+            //get protection OUT 
+            HighlightHeatpump("grille1");
+            HighlightHeatpump("grille2");
+            HighlightHeatpump("grille3");
+            HighlightHeatpump("grille4");
+
         }
 
-        if(index == 6)
+        if (index == 8)
         {
-            HighlightHeatpump("tubes");
+            UnlightHeatpump("grille1", normalGrille1);
+            UnlightHeatpump("grille2", normalGrille2);
+            UnlightHeatpump("grille3", normalGrille3);
+            UnlightHeatpump("grille4", normalGrille4);
+            HighlightHeatpump("fan1");
+            HighlightHeatpump("fan2");
+            HighlightHeatpump("fan3");
+            HighlightHeatpump("fan4");
+
+
         }
 
-        if(index == 10)
+        if (index == 10)
         {
-            HighlightHeatpump("heatpump");
-            HighlightHeatpump("acunit");
+            UnlightHeatpump("fan1", normalFan);
+            UnlightHeatpump("fan2", normalFan);
+            UnlightHeatpump("fan3", normalFan);
+            UnlightHeatpump("fan4", normalFan);
+            HighlightHeatpump("fanmotor1");
+            HighlightHeatpump("fanmotor2");
+            HighlightHeatpump("fanmotor3");
+
         }
+
+        if (index == 12)
+        {
+            UnlightHeatpump("fanmotor1", normalMotorFan);
+            UnlightHeatpump("fanmotor2", normalMotorFan);
+            UnlightHeatpump("fanmotor3", normalMotorFan);
+            HighlightHeatpump("heats");
+
+        }
+
+        if (index == 14)
+        {
+            UnlightHeatpump("heats", normalHeats);
+            HighlightHeatpump("crompessor1");
+            HighlightHeatpump("crompessor2");
+
+        }
+
+
 
 
         // Start the typewriter effect
@@ -201,61 +267,71 @@ public class chatcontroll : MonoBehaviour
 
     private void HighlightHeatpump(string tag)
     {
-        GameObject heatpump = GameObject.FindWithTag(tag);
-        if (heatpump == null)
+        GameObject[] heatpumps = GameObject.FindGameObjectsWithTag(tag);
+
+        if (heatpumps.Length == 0)
         {
-            Debug.LogWarning("No object with tag 'heatpump' found in the scene.");
+            Debug.LogWarning("No objects with tag '" + tag + "' found in the scene.");
             return;
         }
 
-        Renderer renderer = heatpump.GetComponent<Renderer>();
-        if (renderer == null)
+        foreach (GameObject heatpump in heatpumps)
         {
-            Debug.LogWarning("Heatpump object does not have a Renderer component.");
-            return;
-        }
+            Renderer renderer = heatpump.GetComponent<Renderer>();
+            if (renderer == null)
+            {
+                Debug.LogWarning("Heatpump object '" + heatpump.name + "' does not have a Renderer component.");
+                continue;
+            }
 
-        if (highlightMaterial != null)
-        {
-            renderer.material = highlightMaterial;
-            Debug.Log("Heatpump highlighted with new material.");
-        }
-        else
-        {
-            Debug.LogWarning("Highlight material not assigned in inspector.");
+            if (highlightMaterial != null)
+            {
+                renderer.material = highlightMaterial;
+                Debug.Log("Applied highlight material to " + heatpump.name);
+            }
+            else
+            {
+                Debug.LogWarning("Highlight material not assigned in inspector.");
+                break;
+            }
         }
     }
 
     private void UnlightHeatpump(string tag, Material materialt)
     {
-        GameObject heatpump = GameObject.FindWithTag(tag);
-        if (heatpump == null)
+        GameObject[] heatpumps = GameObject.FindGameObjectsWithTag(tag);
+
+        if (heatpumps.Length == 0)
         {
-            Debug.LogWarning("No object with tag 'heatpump' found in the scene.");
+            Debug.LogWarning("No objects with tag '" + tag + "' found in the scene.");
             return;
         }
 
-        Renderer renderer = heatpump.GetComponent<Renderer>();
-        if (renderer == null)
+        foreach (GameObject heatpump in heatpumps)
         {
-            Debug.LogWarning("Heatpump object does not have a Renderer component.");
-            return;
-        }
+            Renderer renderer = heatpump.GetComponent<Renderer>();
+            if (renderer == null)
+            {
+                Debug.LogWarning("Heatpump object '" + heatpump.name + "' does not have a Renderer component.");
+                continue;
+            }
 
-        if (highlightMaterial != null)
-        {
-            renderer.material = materialt;
-            Debug.Log("Heatpump highlighted with new material.");
-        }
-        else
-        {
-            Debug.LogWarning("Highlight material not assigned in inspector.");
+            if (materialt != null)
+            {
+                renderer.material = materialt;
+                Debug.Log("Reverted material on " + heatpump.name);
+            }
+            else
+            {
+                Debug.LogWarning("Provided material for unlighting is null.");
+                break;
+            }
         }
     }
 
 
 
-  
+
     // Override this method to add functionality when a dialogue is displayed
     protected virtual void OnDialogueDisplayed(int dialogueIndex)
     {
@@ -276,19 +352,19 @@ public class chatcontroll : MonoBehaviour
 
             case 3:
                 Debug.Log("Dialogue 4 displayed");
-                UnlightHeatpump("heatpump", normalHeatpumpMaterial);
+               
                 break;
             case 4:
                 //light acunit
                 break;
             case 5:
-                UnlightHeatpump("acunit", normalACUnitMaterial);
+               
                 break;
             case 6:
                 //light tubes
                 break;
             case 7:
-                UnlightHeatpump("tubes", normalTubesMaterial);
+              
                 break;
 
 

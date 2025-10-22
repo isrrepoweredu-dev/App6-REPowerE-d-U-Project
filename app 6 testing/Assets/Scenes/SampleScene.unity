@@ -190,6 +190,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &124033491
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 124033492}
+  - component: {fileID: 124033493}
+  - component: {fileID: 124033494}
+  m_Layer: 5
+  m_Name: Image (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &124033492
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 124033491}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &124033493
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 124033491}
+  m_CullTransparentMesh: 1
+--- !u!114 &124033494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 124033491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &158049980
 GameObject:
   m_ObjectHideFlags: 0
@@ -236,6 +311,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &187664290
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 187664291}
+  - component: {fileID: 187664292}
+  - component: {fileID: 187664293}
+  m_Layer: 5
+  m_Name: Image (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &187664291
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 187664290}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &187664292
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 187664290}
+  m_CullTransparentMesh: 1
+--- !u!114 &187664293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 187664290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &318578527
 GameObject:
   m_ObjectHideFlags: 0
@@ -253,7 +403,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &318578528
 RectTransform:
   m_ObjectHideFlags: 0
@@ -267,6 +417,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1745475130}
+  - {fileID: 1132840918}
+  - {fileID: 187664291}
+  - {fileID: 917164209}
+  - {fileID: 124033492}
+  - {fileID: 893369252}
   m_Father: {fileID: 1242831002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -895,6 +1050,156 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &893369249
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 893369252}
+  - component: {fileID: 893369251}
+  - component: {fileID: 893369250}
+  m_Layer: 5
+  m_Name: Image (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &893369250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893369249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &893369251
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893369249}
+  m_CullTransparentMesh: 1
+--- !u!224 &893369252
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 893369249}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &917164208
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 917164209}
+  - component: {fileID: 917164210}
+  - component: {fileID: 917164211}
+  m_Layer: 5
+  m_Name: Image (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &917164209
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917164208}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &917164210
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917164208}
+  m_CullTransparentMesh: 1
+--- !u!114 &917164211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 917164208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &966360709
 GameObject:
   m_ObjectHideFlags: 0
@@ -1055,6 +1360,81 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_Sprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1132840917
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1132840918}
+  - component: {fileID: 1132840919}
+  - component: {fileID: 1132840920}
+  m_Layer: 5
+  m_Name: Image (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1132840918
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132840917}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &1132840919
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132840917}
+  m_CullTransparentMesh: 1
+--- !u!114 &1132840920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132840917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1777,6 +2157,18 @@ MonoBehaviour:
   normalHeatpumpMaterial: {fileID: -1297869518082289475, guid: fb7672d29edd4cb45b47ddf1732b3884, type: 3}
   normalACUnitMaterial: {fileID: -3763230954072584599, guid: 406a681abdd5df4439c381c06eddbac3, type: 3}
   normalTubesMaterial: {fileID: -4518484804227798339, guid: 00664972369c07b4e9398a62b54d8b0f, type: 3}
+  normalOut1: {fileID: -5168601630408990121, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalOut2: {fileID: 1841320394984048531, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalOut3: {fileID: 7481211073751134246, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalGrille1: {fileID: -7466139772684322002, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalGrille2: {fileID: -7466139772684322002, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalGrille3: {fileID: 1841320394984048531, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalGrille4: {fileID: -5168601630408990121, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalFan: {fileID: 2100000, guid: efb9c3665185fea4ca3b2c7c6d666010, type: 2}
+  normalMotorFan: {fileID: -5414233348844619025, guid: c547c236bbe0d604c9a37a0872d03d63, type: 3}
+  normalHeats: {fileID: 2100000, guid: af84e6b16353c294db86126258d2cb26, type: 2}
+  normalCompressor: {fileID: 2100000, guid: 9acfb5c8c93af41469eb0592dbb78143, type: 2}
+  normalCapacitor: {fileID: 2100000, guid: 367c1a0010c287b498acd15980111218, type: 2}
   typingSpeed: 0.05
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
@@ -1785,75 +2177,79 @@ MonoBehaviour:
   - You can move, rotate and scale the model using touch gestures. When you're satisfied,
     tap the Model Manipulation toggle to disable movement and lock the system in
     place. You can turn manipulation back on later to reposition the model.
-  - 'This is the outdoor unit of a reversible air-to-air heat pump system,
-
-    responsible
-    for exchanging heat with the surrounding outdoor air,
-
-    either by releasing
-    heat in Cooling or absorbing it in Heating.'
-  - 'Standard testing procedures include checking for clear airflow paths,
-
-    verifying
-    the outdoor fan is operating correctly under load,
-
-    and confirming warm or
-    cool discharge air depending on the mode.'
-  - 'This is the indoor unit, commonly called the fan-coil or air handler,
-
-    which
-    circulates room air across a refrigerant coil to condition the space,
-
-    by
-    removing heat in Cooling or supplying heat in Heating.'
-  - Standard testing procedures include inspecting filter cleanliness and airflow,
-    measuring the air temperature before and after the coil, and comparing the temperature
-    difference to reference values for heating and cooling
-  - 'These are the refrigerant lines, which connect the indoor and outdoor units,
-
-    carrying
-    refrigerant in a closed loop that reverses direction between modes,
-
-    to enable
-    both Cooling and Heating through the same system.'
-  - 'Standard procedures include observing line temperatures conceptually,
-
-    recognizing
-    which line should feel warmer or cooler in each mode,
-
-    and using this understanding
-    to confirm correct refrigerant flow.'
-  - 'In Cooling mode, the indoor coil condenses moisture from humid air,
-
-    which
-    must be collected and drained safely from the indoor unit,
-
-    to prevent water
-    damage and ensure consistent performance.'
-  - 'Standard testing includes verifying unobstructed condensate drainage,
-
-    checking
-    for signs of overflow or leakage around the base,
-
-    and ensuring drainage
-    components are securely connected.'
-  - 'Properly installed units should operate with minimal vibration and noise,
-
-    as
-    both the indoor and outdoor components contain moving parts,
-
-    including fans
-    and a compressor that may emit diagnostic sounds.'
-  - 'Standard checks include listening for abnormal noises like rattling or scraping,
-
-    assessing
-    whether vibration is excessive under normal operation,
-
-    and investigating
-    unusual sounds as signs of imbalance or obstruction.'
+  - In this AR application, users will be guided through inspection procedures for
+    a residential air-to-air heat pump system. The application presents interactive
+    3D models to support learning and hands-on visualization of the system's main
+    components and their functions.
+  - "You will be guided step-by-step through inspection and maintenance of the system\u2019s
+    key components. Let\u2019s begin with the outdoor heat pump unit."
+  - The outer casing encloses and protects all internal components of the outdoor
+    unit. It shields the system from rain, dust, impact, and temperature fluctuations.
+    It also provides structural support for mounting and handling.
+  - During inspection, the user should look for signs of physical damage such as
+    dents, corrosion, or missing screws. Panels should be properly aligned and tightly
+    secured. Any deformation or rust may compromise protection and ventilation.
+  - The protective grille covers the fan area while allowing airflow through the
+    unit. It prevents foreign objects, leaves, or animals from entering and damaging
+    internal components. Maintaining clear airflow through this area is critical
+    for heat exchange.
+  - Inspect the grille for cracks, warping, or clogged openings caused by debris
+    buildup. Ensure that it is securely fastened and not obstructing the fan blades.
+    Cleaning may be required to restore full airflow efficiency.
+  - "The propeller fan pulls air across the heat exchanger to remove heat from the
+    refrigerant. It plays a vital role in maintaining the unit\u2019s cooling performance.
+    The fan must rotate freely at consistent speeds to ensure efficient operation."
+  - The user should examine the fan blades for cracks, bending, or imbalance. Spin
+    the fan gently to confirm smooth rotation without resistance or noise. Any visible
+    damage may reduce airflow or lead to motor strain.
+  - The fan motor powers the propeller to drive air through the unit during operation.
+    It is an electric motor that must perform reliably in outdoor conditions. It
+    connects to the control system and responds to cooling demands.
+  - Visually inspect the motor for rust, burn marks, or loose mounting. Check electrical
+    terminals for corrosion or frayed wires. During testing, unusual noise or heat
+    may indicate failure or wear.
+  - The heat exchanger coil transfers heat from the refrigerant to the outside air.
+    It consists of metal fins and tubing that allow efficient thermal exchange. Clean
+    airflow across this surface is essential for system performance.
+  - Check the coil for dirt, dust, or bent fins that may block airflow. Use a coil
+    brush or cleaner if buildup is present. Also look for signs of corrosion or refrigerant
+    leaks around the tubing.
+  - The compressor circulates and pressurizes refrigerant through the system. It
+    is considered the heart of the heat pump, enabling the heating and cooling cycle.
+    The compressor converts low-pressure gas into high-pressure vapor.
+  - The compressor circulates and pressurizes refrigerant through the system. It
+    is considered the heart of the heat pump, enabling the heating and cooling cycle.
+    The compressor converts low-pressure gas into high-pressure vapor.
+  - Listen for loud or irregular sounds while the unit is running. Touch the casing
+    to check for excessive vibration or heat. Inspect the thick black discharge line
+    for secure attachment and insulation wear.
+  - The capacitor stores and releases electrical energy to start and run the compressor
+    and fan motor. It provides a boost during startup and stabilizes voltage during
+    operation. A functional capacitor is essential for consistent system performance.
+  - Look for bulging, oil leakage, or discoloration - signs of capacitor failure.
+    Ensure terminals are tight and not corroded. Testing with a multimeter can confirm
+    correct capacitance values.
+  - Wires and tubes connect the key electrical and refrigerant components within
+    the outdoor unit. The thick black tube from the compressor handles high-pressure
+    refrigerant. Smaller wires and tubes connect the capacitor, motor, and other
+    elements.
+  - Check all visible wiring for burns, cuts, or loosened connectors. Inspect tubes
+    for kinks, cracks, or signs of refrigerant leaks. Ensure cable routing avoids
+    pinching or contact with hot surfaces.
+  - These external cables deliver power and control signals to the outdoor unit.
+    Typically, the black wires carry power while the blue wire may serve for communication
+    or grounding. They enter the unit through weatherproof ports.
+  - Ensure all cables are securely connected and the insulation is intact. Look for
+    signs of wear, melting, or water intrusion at entry points. Proper sealing prevents
+    electrical hazards and system faults.
   imagesToDisplay:
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1745475131}
+  - {fileID: 1132840920}
+  - {fileID: 187664293}
+  - {fileID: 917164211}
+  - {fileID: 124033494}
+  - {fileID: 893369250}
+  panelimages: {fileID: 0}
 --- !u!4 &1873664853
 Transform:
   m_ObjectHideFlags: 0

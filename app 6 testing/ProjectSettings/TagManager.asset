@@ -7,6 +7,26 @@ TagManager:
   - heatpump
   - acunit
   - tubes
+  - out1
+  - out2
+  - out3
+  - grille1
+  - grille2
+  - grille3
+  - grille4
+  - fan1
+  - fan2
+  - fan3
+  - fan4
+  - fanmotor1
+  - fanmotor2
+  - fanmotor3
+  - heats
+  - compressor1
+  - compressor2
+  - capacitor
+  - insidetubes
+  - outsidetubes
   layers:
   - Default
   - TransparentFX
