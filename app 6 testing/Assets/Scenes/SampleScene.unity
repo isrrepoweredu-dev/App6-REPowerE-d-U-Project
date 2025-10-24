@@ -207,7 +207,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &124033492
 RectTransform:
   m_ObjectHideFlags: 0
@@ -255,7 +255,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: b0f509a31efc4874cad20f1a584af5e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -328,7 +328,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &187664291
 RectTransform:
   m_ObjectHideFlags: 0
@@ -376,7 +376,82 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: b622529b01d9d2c4dbd5239b92c7a6af, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!1 &312695557
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 312695558}
+  - component: {fileID: 312695559}
+  - component: {fileID: 312695560}
+  m_Layer: 5
+  m_Name: Image (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &312695558
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312695557}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &312695559
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312695557}
+  m_CullTransparentMesh: 1
+--- !u!114 &312695560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 312695557}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 45175c19a224d9245ac4a465529aca77, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -403,7 +478,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &318578528
 RectTransform:
   m_ObjectHideFlags: 0
@@ -413,7 +488,7 @@ RectTransform:
   m_GameObject: {fileID: 318578527}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.58158, y: 0.58158, z: 0.58158}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1745475130}
@@ -422,11 +497,14 @@ RectTransform:
   - {fileID: 917164209}
   - {fileID: 124033492}
   - {fileID: 893369252}
+  - {fileID: 1067245313}
+  - {fileID: 312695558}
+  - {fileID: 669769030}
   m_Father: {fileID: 1242831002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 796, y: -208.65088}
+  m_AnchoredPosition: {x: 792.07, y: -123}
   m_SizeDelta: {x: 523.5461, y: 371.8444}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &318578529
@@ -573,6 +651,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &669769027
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 669769030}
+  - component: {fileID: 669769029}
+  - component: {fileID: 669769028}
+  m_Layer: 5
+  m_Name: Image (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &669769028
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669769027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: e9829eb1b8d52de4081ca8aaba71ac73, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &669769029
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669769027}
+  m_CullTransparentMesh: 1
+--- !u!224 &669769030
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669769027}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &705507993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1067,7 +1220,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &893369250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1088,7 +1241,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 88c3afa157542b24d8e5733b1124006f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1142,7 +1295,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &917164209
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1190,7 +1343,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: cd8f98d8bd3104f4192e67557e8b00d6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1369,6 +1522,81 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &1067245312
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1067245313}
+  - component: {fileID: 1067245314}
+  - component: {fileID: 1067245315}
+  m_Layer: 5
+  m_Name: Image (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1067245313
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1067245312}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 318578528}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 261.88297, y: -187.2466}
+  m_SizeDelta: {x: 489.7659, y: 334.4932}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &1067245314
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1067245312}
+  m_CullTransparentMesh: 1
+--- !u!114 &1067245315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1067245312}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 6b2e37f1c03576d49b1e41863a666393, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1132840917
 GameObject:
   m_ObjectHideFlags: 0
@@ -1386,7 +1614,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1132840918
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1434,7 +1662,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 9dace48412af0d84d9045f936325f41d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1774,7 +2002,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1745475130
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1814,7 +2042,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 2d8bc523ac0219d41b25397c1469968a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1963,7 +2191,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -333, y: 247}
+  m_AnchoredPosition: {x: -285, y: 247}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1820067745
@@ -2008,15 +2236,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.0054634
+      value: 0.9102698
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0054634
+      value: 0.9102698
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.0054634
+      value: 0.9102698
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2048,11 +2276,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 533
+      value: 481
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -481
+      value: -483.33
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2169,7 +2397,10 @@ MonoBehaviour:
   normalHeats: {fileID: 2100000, guid: af84e6b16353c294db86126258d2cb26, type: 2}
   normalCompressor: {fileID: 2100000, guid: 9acfb5c8c93af41469eb0592dbb78143, type: 2}
   normalCapacitor: {fileID: 2100000, guid: 367c1a0010c287b498acd15980111218, type: 2}
-  typingSpeed: 0.05
+  speed: 0.1
+  typingSpeed: 1e-31
+  riseHeight: 0.3
+  riseSpeed: 0.2
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -2217,9 +2448,6 @@ MonoBehaviour:
   - The compressor circulates and pressurizes refrigerant through the system. It
     is considered the heart of the heat pump, enabling the heating and cooling cycle.
     The compressor converts low-pressure gas into high-pressure vapor.
-  - The compressor circulates and pressurizes refrigerant through the system. It
-    is considered the heart of the heat pump, enabling the heating and cooling cycle.
-    The compressor converts low-pressure gas into high-pressure vapor.
   - Listen for loud or irregular sounds while the unit is running. Touch the casing
     to check for excessive vibration or heat. Inspect the thick black discharge line
     for secure attachment and insulation wear.
@@ -2242,6 +2470,12 @@ MonoBehaviour:
   - Ensure all cables are securely connected and the insulation is intact. Look for
     signs of wear, melting, or water intrusion at entry points. Proper sealing prevents
     electrical hazards and system faults.
+  - We will now switch from the outdoor unit to visualizing the indoor unit of the
+    air-to-air heat pump system. This component is installed inside the building
+    and is responsible for circulating conditioned air into the room.
+  - In the next steps, users will be guided through the inspection and maintenance
+    steps of key elements of the indoor unit, including the outer casing, air filters
+    and air outlet flap.
   imagesToDisplay:
   - {fileID: 1745475131}
   - {fileID: 1132840920}
@@ -2249,7 +2483,10 @@ MonoBehaviour:
   - {fileID: 917164211}
   - {fileID: 124033494}
   - {fileID: 893369250}
-  panelimages: {fileID: 0}
+  - {fileID: 1067245315}
+  - {fileID: 312695560}
+  - {fileID: 669769028}
+  panelimages: {fileID: 318578527}
 --- !u!4 &1873664853
 Transform:
   m_ObjectHideFlags: 0

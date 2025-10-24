@@ -33,9 +33,16 @@ public class chatcontroll : MonoBehaviour
     public Material normalHeats;
     public Material normalCompressor;
     public Material normalCapacitor;
+    public float speed = 0.1f;
 
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f;
+
+    [Tooltip("How far each part should rise")]
+    public float riseHeight = 0.5f;
+
+    [Tooltip("How fast the parts should move upwards")]
+    public float riseSpeed = 1.0f;
 
     [Header("Dialogue Content")]
     [TextArea(3, 10)]
@@ -48,6 +55,15 @@ public class chatcontroll : MonoBehaviour
     private int currentDialogueIndex = 0;
     private bool isTyping = false;
     private Coroutine typingCoroutine;
+    private GameObject outpart1;
+    private GameObject outpart2;
+    private GameObject outpart3;
+    private GameObject outpart4;
+    private GameObject outpart5;
+    private GameObject outpart6;
+    private GameObject outpart7;
+    private GameObject outpart8;
+    private GameObject outpart9;
 
     void Start()
     {
@@ -68,6 +84,74 @@ public class chatcontroll : MonoBehaviour
         ShowDialogue(currentDialogueIndex);
     }
 
+    private void FindSeasonObjectsInHierarchy(GameObject parent)
+    {
+        // Search through all children (even inactive ones)
+        foreach (Transform child in parent.transform)
+        {
+            if (child.CompareTag("out2"))
+            {
+                outpart1 = child.gameObject;
+            }
+            if (child.CompareTag("grille1"))
+            {
+                outpart2 = child.gameObject;
+            }
+            if (child.CompareTag("grille2"))
+            {
+                outpart3 = child.gameObject;
+            }
+            if (child.CompareTag("grille3"))
+            {
+                outpart4 = child.gameObject;
+            }
+            if (child.CompareTag("grille4"))
+            {
+                outpart5 = child.gameObject;
+            }
+            if (child.CompareTag("s1"))
+            {
+                outpart6 = child.gameObject;
+            }
+            if (child.CompareTag("s2"))
+            {
+                outpart7 = child.gameObject;
+            }
+            if (child.CompareTag("s3"))
+            {
+                outpart8 = child.gameObject;
+            }
+            if (child.CompareTag("s4"))
+            {
+                outpart9 = child.gameObject;
+            }
+            // Recursively search deeper children
+            if (child.childCount > 0)
+            {
+                FindSeasonObjectsInHierarchy(child.gameObject);
+            }
+        }
+    }
+
+    private IEnumerator RiseAndDeactivate(GameObject obj)
+    {
+        Vector3 startPos = obj.transform.position;
+        //Vector3 targetPos = startPos + Vector3.up * riseHeight;
+        Vector3 targetPos = startPos + Vector3.back * riseHeight;
+
+        float elapsed = 0f;
+        while (elapsed < riseHeight / riseSpeed)
+        {
+            obj.transform.position = Vector3.Lerp(startPos, targetPos, elapsed / (riseHeight / riseSpeed));
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        obj.transform.position = targetPos;
+        yield return new WaitForSeconds(0.5f);
+        obj.SetActive(false);
+    }
+
     private void ShowDialogue(int index)
     {
         if (dialogues == null || index < 0 || index >= dialogues.Length)
@@ -79,7 +163,8 @@ public class chatcontroll : MonoBehaviour
         // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //UNCOMMENT LATER
+            //nextButton.interactable = false;
         }
 
         // ✅ Trigger side-effects immediately when a dialogue starts
@@ -98,11 +183,35 @@ public class chatcontroll : MonoBehaviour
             HighlightHeatpump("out1");
             HighlightHeatpump("out2");
             HighlightHeatpump("out3");
+            panelimages.SetActive(true);  
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[0].gameObject.SetActive(true);  // Show the first image
+            }
         }
 
         if (index == 6)
         {
-            //get protection OUT 
+            UnlightHeatpump("out1", normalOut1);
+            UnlightHeatpump("out3", normalOut3);
+            UnlightHeatpump("out2", normalOut2);
+
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+            FindSeasonObjectsInHierarchy(arObject);
+
+            StartCoroutine(RiseAndDeactivate(outpart1));
+            StartCoroutine(RiseAndDeactivate(outpart6));
+            StartCoroutine(RiseAndDeactivate(outpart7));
+            StartCoroutine(RiseAndDeactivate(outpart8));
+            StartCoroutine(RiseAndDeactivate(outpart9));
+
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[1].gameObject.SetActive(true);  // Show the first image
+            }
+
+            
             HighlightHeatpump("grille1");
             HighlightHeatpump("grille2");
             HighlightHeatpump("grille3");
@@ -116,11 +225,22 @@ public class chatcontroll : MonoBehaviour
             UnlightHeatpump("grille2", normalGrille2);
             UnlightHeatpump("grille3", normalGrille3);
             UnlightHeatpump("grille4", normalGrille4);
+
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+            FindSeasonObjectsInHierarchy(arObject);
+            StartCoroutine(RiseAndDeactivate(outpart2));
+            StartCoroutine(RiseAndDeactivate(outpart3));
+            StartCoroutine(RiseAndDeactivate(outpart4));
+            StartCoroutine(RiseAndDeactivate(outpart5));
+
             HighlightHeatpump("fan1");
             HighlightHeatpump("fan2");
             HighlightHeatpump("fan3");
             HighlightHeatpump("fan4");
-
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[2].gameObject.SetActive(true);  // Show the first image
+            }
 
         }
 
@@ -133,6 +253,10 @@ public class chatcontroll : MonoBehaviour
             HighlightHeatpump("fanmotor1");
             HighlightHeatpump("fanmotor2");
             HighlightHeatpump("fanmotor3");
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[3].gameObject.SetActive(true);  // Show the first image
+            }
 
         }
 
@@ -142,17 +266,69 @@ public class chatcontroll : MonoBehaviour
             UnlightHeatpump("fanmotor2", normalMotorFan);
             UnlightHeatpump("fanmotor3", normalMotorFan);
             HighlightHeatpump("heats");
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[4].gameObject.SetActive(true);  // Show the first image
+            }
 
         }
 
         if (index == 14)
         {
             UnlightHeatpump("heats", normalHeats);
-            HighlightHeatpump("crompessor1");
-            HighlightHeatpump("crompessor2");
+            HighlightHeatpump("c1");
+            HighlightHeatpump("c2");
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[5].gameObject.SetActive(true);  // Show the first image
+            }
 
         }
 
+        if (index == 16)
+        {
+            UnlightHeatpump("c1", normalCompressor);
+            UnlightHeatpump("c2", normalCompressor);
+            HighlightHeatpump("capacitor");
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[6].gameObject.SetActive(true);  // Show the first image
+            }
+
+        }
+
+        if (index == 18)
+        {
+            UnlightHeatpump("capacitor", normalCapacitor);
+            HighlightHeatpump("insidetubes");
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[7].gameObject.SetActive(true);  // Show the first image
+            }
+
+        }
+        
+        if (index == 20)
+        {
+            HighlightHeatpump("outsidetubes");
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[8].gameObject.SetActive(true);  // Show the first image
+            }
+
+        }
+
+        if (index == 22)
+        {
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned");
+            GameObject arObject2 = GameObject.FindGameObjectWithTag("acunit");
+            arObject.SetActive(false);
+            arObject2.SetActive(true);
+            
+
+        }
 
 
 

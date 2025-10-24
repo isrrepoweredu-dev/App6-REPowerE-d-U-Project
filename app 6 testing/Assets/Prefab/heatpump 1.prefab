@@ -1161,7 +1161,7 @@ GameObject:
   - component: {fileID: 9205494369516383401}
   m_Layer: 0
   m_Name: Shape_20 - DefaSult_0
-  m_TagString: Untagged
+  m_TagString: grille3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4196,7 +4196,7 @@ GameObject:
   - component: {fileID: 5369588649823618303}
   m_Layer: 0
   m_Name: Helix001_14 - Defaulta_0
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4844,7 +4844,7 @@ GameObject:
   - component: {fileID: 497765538991038517}
   m_Layer: 0
   m_Name: Line021_17 - Defaultzx_0
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5823,7 +5823,7 @@ GameObject:
   - component: {fileID: 8654853462251631249}
   m_Layer: 0
   m_Name: "Circle009_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6161,7 +6161,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2415019893307659657
 Transform:
   m_ObjectHideFlags: 0
@@ -7078,7 +7078,7 @@ GameObject:
   - component: {fileID: 3875347842434728665}
   m_Layer: 0
   m_Name: "Circle011_01 - Defaults36\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -7728,7 +7728,7 @@ GameObject:
   - component: {fileID: 7592601163203011660}
   m_Layer: 0
   m_Name: Object080_decals_0
-  m_TagString: Untagged
+  m_TagString: s4
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10729,7 +10729,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &6227796391971459095
 Transform:
   m_ObjectHideFlags: 0
@@ -14291,7 +14291,7 @@ GameObject:
   - component: {fileID: 5386217847265800402}
   m_Layer: 0
   m_Name: Shape003_14 - Default_0_0
-  m_TagString: Untagged
+  m_TagString: grille2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18699,7 +18699,7 @@ GameObject:
   - component: {fileID: 8760303756381502208}
   m_Layer: 0
   m_Name: Object005_08 - DefaultZ_0
-  m_TagString: Untagged
+  m_TagString: fan4
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -18878,7 +18878,7 @@ GameObject:
   - component: {fileID: 3178981136404731681}
   m_Layer: 0
   m_Name: "Cylinder249_01 - Default36\uFFFD\uFFFD\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: c1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19369,7 +19369,7 @@ GameObject:
   - component: {fileID: 1516134211833013618}
   m_Layer: 0
   m_Name: "Circle012_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20024,7 +20024,7 @@ GameObject:
   - component: {fileID: 6347992549938873797}
   m_Layer: 0
   m_Name: Shape002_20 - Default_0
-  m_TagString: Untagged
+  m_TagString: grille4
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -20295,7 +20295,7 @@ GameObject:
   - component: {fileID: 2416938723638876069}
   m_Layer: 0
   m_Name: Cylinder060_08 - Default_0
-  m_TagString: Untagged
+  m_TagString: fanmotor3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -24210,7 +24210,7 @@ GameObject:
   - component: {fileID: 1181443773992236361}
   m_Layer: 0
   m_Name: Box233_20 - Default_0
-  m_TagString: Untagged
+  m_TagString: s2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -28691,7 +28691,7 @@ GameObject:
   - component: {fileID: 6386886112440340260}
   m_Layer: 0
   m_Name: "Circle005_01 - Defaults36\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31857,7 +31857,7 @@ GameObject:
   - component: {fileID: 648748422407805282}
   m_Layer: 0
   m_Name: Box232_20 - Default_0
-  m_TagString: Untagged
+  m_TagString: s3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32262,7 +32262,7 @@ GameObject:
   - component: {fileID: 6897699106912405602}
   m_Layer: 0
   m_Name: Cylinder251_15 - Defaultx_0
-  m_TagString: Untagged
+  m_TagString: capacitor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32472,7 +32472,7 @@ GameObject:
   - component: {fileID: 85127071244260888}
   m_Layer: 0
   m_Name: Cylinder059_08 - DefZaultZ_0
-  m_TagString: Untagged
+  m_TagString: fanmotor1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -32664,12 +32664,12 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.002092707, y: 0.002092707, z: 0.002092707}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8660225235900995862}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!1 &4610730962490687838
 GameObject:
   m_ObjectHideFlags: 0
@@ -35386,7 +35386,7 @@ GameObject:
   - component: {fileID: 2767631309929225505}
   m_Layer: 0
   m_Name: Line001_17 - DefSault_0
-  m_TagString: Untagged
+  m_TagString: outsidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39326,7 +39326,7 @@ GameObject:
   - component: {fileID: 7024893167144307919}
   m_Layer: 0
   m_Name: "Circle013_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -39556,7 +39556,7 @@ GameObject:
   - component: {fileID: 7683326983071920246}
   m_Layer: 0
   m_Name: Object037_zx_0
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40697,7 +40697,7 @@ GameObject:
   - component: {fileID: 4261808782947047801}
   m_Layer: 0
   m_Name: Line019_05 - Default_0
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -40929,7 +40929,7 @@ GameObject:
   - component: {fileID: 2920426942723495752}
   m_Layer: 0
   m_Name: Line024_15 - Defaultxx_0
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -41860,7 +41860,7 @@ GameObject:
   - component: {fileID: 5680755153056461632}
   m_Layer: 0
   m_Name: Box231_20 - Default_0
-  m_TagString: Untagged
+  m_TagString: s1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43126,7 +43126,7 @@ GameObject:
   - component: {fileID: 3449469525663665473}
   m_Layer: 0
   m_Name: Shape003_14 - Default_0
-  m_TagString: Untagged
+  m_TagString: grille1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -43702,7 +43702,7 @@ GameObject:
   - component: {fileID: 3205766606404562821}
   m_Layer: 0
   m_Name: "Circle007_01 - Defaults36\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -49031,7 +49031,7 @@ GameObject:
   - component: {fileID: 3017034764441861796}
   m_Layer: 0
   m_Name: "Circle006_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50291,7 +50291,7 @@ GameObject:
   - component: {fileID: 427347878227876408}
   m_Layer: 0
   m_Name: Object004_08 - DefaultZ_0
-  m_TagString: Untagged
+  m_TagString: fan3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -50436,7 +50436,7 @@ GameObject:
   - component: {fileID: 1312589527240306902}
   m_Layer: 0
   m_Name: "Line018_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: insidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52728,7 +52728,7 @@ GameObject:
   - component: {fileID: 7147315537936896783}
   m_Layer: 0
   m_Name: Line003_24 - Default_0
-  m_TagString: Untagged
+  m_TagString: outsidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -52811,7 +52811,7 @@ GameObject:
   - component: {fileID: 537657290246433787}
   m_Layer: 0
   m_Name: Box228_20 - DefaSult_0
-  m_TagString: Untagged
+  m_TagString: out2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -53542,7 +53542,7 @@ GameObject:
   - component: {fileID: 8818574305396181789}
   m_Layer: 0
   m_Name: Object002_08 - DefaultZ_0
-  m_TagString: Untagged
+  m_TagString: fan1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55043,7 +55043,7 @@ GameObject:
   - component: {fileID: 40199582435768142}
   m_Layer: 0
   m_Name: "Circle004_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -55126,7 +55126,7 @@ GameObject:
   - component: {fileID: 8206860422416763291}
   m_Layer: 0
   m_Name: "Circle008_01 - Defaults36\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56332,7 +56332,7 @@ GameObject:
   - component: {fileID: 4882800508172438183}
   m_Layer: 0
   m_Name: Line002_17 - Default_0
-  m_TagString: Untagged
+  m_TagString: outsidetubes
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56448,7 +56448,7 @@ GameObject:
   - component: {fileID: 6470833794396705349}
   m_Layer: 0
   m_Name: Box225_20 - Default_0
-  m_TagString: Untagged
+  m_TagString: out1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -56963,7 +56963,7 @@ GameObject:
   - component: {fileID: 2293516474133630314}
   m_Layer: 0
   m_Name: "Circle010_01 - Defaults36\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: heats
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -59118,7 +59118,7 @@ GameObject:
   - component: {fileID: 4657978299627167165}
   m_Layer: 0
   m_Name: Box229_20 - DefaSultZ_0
-  m_TagString: Untagged
+  m_TagString: out3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61798,7 +61798,7 @@ GameObject:
   - component: {fileID: 7866984276040865812}
   m_Layer: 0
   m_Name: "Cylinder248_01 - Default36\uFFFD\uFFFDzxc\uFFFD\uFFFD_0"
-  m_TagString: Untagged
+  m_TagString: c2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -61945,7 +61945,7 @@ GameObject:
   - component: {fileID: 5318992061085808627}
   m_Layer: 0
   m_Name: Cylinder061_08 - DefZaultZ_0
-  m_TagString: Untagged
+  m_TagString: fanmotor2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -64107,7 +64107,7 @@ GameObject:
   - component: {fileID: 9068468419698441080}
   m_Layer: 0
   m_Name: Object003_08 - DefaultZ_0
-  m_TagString: Untagged
+  m_TagString: fan2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
