@@ -34,6 +34,15 @@ TagManager:
   - spawned
   - c1
   - c2
+  - outerac
+  - doorac
+  - filtersac
+  - lowerac
+  - remove
+  - remove2
+  - z1
+  - z2
+  - z3
   layers:
   - Default
   - TransparentFX

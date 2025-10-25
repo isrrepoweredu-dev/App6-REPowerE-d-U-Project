@@ -33,6 +33,9 @@ public class chatcontroll : MonoBehaviour
     public Material normalHeats;
     public Material normalCompressor;
     public Material normalCapacitor;
+    public Material acwhite;
+    public Material acdoor;
+    public Material acfilters;
     public float speed = 0.1f;
 
     [Header("Typewriter Effect")]
@@ -64,6 +67,14 @@ public class chatcontroll : MonoBehaviour
     private GameObject outpart7;
     private GameObject outpart8;
     private GameObject outpart9;
+    private GameObject acunit;
+    private GameObject acdoor1;
+    private GameObject acdoor2;
+    private GameObject acdown1;
+    private GameObject acdown2;
+    private GameObject z1;
+    private GameObject z2;
+    private GameObject z3;
 
     void Start()
     {
@@ -124,6 +135,38 @@ public class chatcontroll : MonoBehaviour
             if (child.CompareTag("s4"))
             {
                 outpart9 = child.gameObject;
+            }
+            if (child.CompareTag("acunit"))
+            {
+                acunit = child.gameObject;
+            }
+            if (child.CompareTag("doorac"))
+            {
+                acdoor2 = child.gameObject;
+            }
+            if (child.CompareTag("remove"))
+            {
+                acdoor1 = child.gameObject;
+            }
+            if (child.CompareTag("lowerac"))
+            {
+                acdown2 = child.gameObject;
+            }
+            if (child.CompareTag("remove2"))
+            {
+                acdown1 = child.gameObject;
+            }
+            if (child.CompareTag("z1"))
+            {
+                z1 = child.gameObject;
+            }
+            if (child.CompareTag("z2"))
+            {
+                z2 = child.gameObject;
+            }
+            if (child.CompareTag("z3"))
+            {
+                z3 = child.gameObject;
             }
             // Recursively search deeper children
             if (child.childCount > 0)
@@ -322,12 +365,105 @@ public class chatcontroll : MonoBehaviour
 
         if (index == 22)
         {
-            GameObject arObject = GameObject.FindGameObjectWithTag("spawned");
-            GameObject arObject2 = GameObject.FindGameObjectWithTag("acunit");
+            imagesToDisplay[0].gameObject.SetActive(false);
+            imagesToDisplay[1].gameObject.SetActive(false);
+            imagesToDisplay[2].gameObject.SetActive(false);
+            imagesToDisplay[3].gameObject.SetActive(false);
+            imagesToDisplay[4].gameObject.SetActive(false);
+            imagesToDisplay[5].gameObject.SetActive(false);
+            imagesToDisplay[6].gameObject.SetActive(false);
+            imagesToDisplay[7].gameObject.SetActive(false);
+            imagesToDisplay[8].gameObject.SetActive(false);
+            panelimages.SetActive(false);
+            GameObject arObject = GameObject.FindGameObjectWithTag("heatpump");
+            GameObject arObject2 = GameObject.FindGameObjectWithTag("spawned");
+            FindSeasonObjectsInHierarchy(arObject2);
             arObject.SetActive(false);
-            arObject2.SetActive(true);
+            acunit.SetActive(true);
             
 
+        }
+
+        if (index == 24)
+        {
+            panelimages.SetActive(true);
+            HighlightHeatpump("outerac");
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[9].gameObject.SetActive(true);  // Show the first image
+            }
+
+
+        }
+
+        if (index == 25)
+        {
+            
+            
+            
+
+        }
+
+        if (index == 26)
+        {
+            UnlightHeatpump("outerac", acwhite);
+            GameObject arObject2 = GameObject.FindGameObjectWithTag("spawned");
+            FindSeasonObjectsInHierarchy(arObject2);
+            acdoor1.SetActive(false);
+            acdoor2.SetActive(true);
+            //HighlightHeatpump("doorac");
+        }
+
+        if (index == 27)
+        {
+            //UnlightHeatpump("doorac", acdoor);
+            HighlightHeatpump("filtersac");
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[10].gameObject.SetActive(true);  // Show the first image
+            }
+
+
+        }
+
+        if (index == 28)
+        {
+            UnlightHeatpump("filtersac", acfilters);
+            GameObject arObject = GameObject.FindGameObjectWithTag("spawned"); // Replace with your AR object tag
+            FindSeasonObjectsInHierarchy(arObject);
+            acdown1.SetActive(false);
+            acdown2.SetActive(true);
+            //HighlightHeatpump("lowerac");
+
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[11].gameObject.SetActive(true);  // Show the first image
+            }
+
+
+        }
+
+        if (index == 29)
+        {
+
+            //UnlightHeatpump("lowerac", acwhite);
+        }
+
+        if (index == 30)
+        {
+            GameObject arObject2 = GameObject.FindGameObjectWithTag("spawned");
+            FindSeasonObjectsInHierarchy(arObject2);
+            acunit.SetActive(false);
+            z1.SetActive(true);
+            z2.SetActive(true);
+            z3.SetActive(true);
+            //UnlightHeatpump("lowerac", acwhite);
+            if (imagesToDisplay.Length > 0)
+            {
+                imagesToDisplay[12].gameObject.SetActive(true);  // Show the first image
+            }
         }
 
 
