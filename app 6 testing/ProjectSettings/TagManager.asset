@@ -43,6 +43,7 @@ TagManager:
   - z1
   - z2
   - z3
+  - h3
   layers:
   - Default
   - TransparentFX

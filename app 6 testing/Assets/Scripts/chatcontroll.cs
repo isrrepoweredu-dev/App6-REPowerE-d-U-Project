@@ -75,6 +75,7 @@ public class chatcontroll : MonoBehaviour
     private GameObject z1;
     private GameObject z2;
     private GameObject z3;
+    private GameObject heati;
 
     void Start()
     {
@@ -167,6 +168,10 @@ public class chatcontroll : MonoBehaviour
             if (child.CompareTag("z3"))
             {
                 z3 = child.gameObject;
+            }
+            if (child.CompareTag("h3"))
+            {
+                heati = child.gameObject;
             }
             // Recursively search deeper children
             if (child.childCount > 0)
@@ -435,6 +440,8 @@ public class chatcontroll : MonoBehaviour
             FindSeasonObjectsInHierarchy(arObject);
             acdown1.SetActive(false);
             acdown2.SetActive(true);
+
+           
             //HighlightHeatpump("lowerac");
 
             if (imagesToDisplay.Length > 0)
@@ -459,6 +466,8 @@ public class chatcontroll : MonoBehaviour
             z1.SetActive(true);
             z2.SetActive(true);
             z3.SetActive(true);
+            heati.SetActive(true);
+            
             //UnlightHeatpump("lowerac", acwhite);
             if (imagesToDisplay.Length > 0)
             {
