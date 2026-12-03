@@ -1,8 +1,8 @@
 ﻿using System.Collections;
-using UnityEngine;
-using UnityEngine.UIElements;
-using UnityEngine.UI;
 using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.UIElements;
 using Image = UnityEngine.UI.Image;
 
 public class chatcontroll : MonoBehaviour
@@ -12,6 +12,7 @@ public class chatcontroll : MonoBehaviour
     public TextMeshProUGUI dialogueText;
     public UnityEngine.UI.Button nextButton;
     public TextMeshProUGUI nextButtonText;
+    public TextMeshProUGUI housemanipulation;
     public GameObject imagePanel;
     public Image imageOnPanel;
 
@@ -49,6 +50,21 @@ public class chatcontroll : MonoBehaviour
 
     [Header("Dialogue Content")]
     [TextArea(3, 10)]
+    public string[] dialogues_EN;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_PT;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_ES;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_DE;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_SK;
+
+    [TextArea(3, 10)]
     public string[] dialogues;
 
     [Header("Images to display")]
@@ -82,10 +98,28 @@ public class chatcontroll : MonoBehaviour
         // Initialize the dialogue system
         if (nextButton != null)
         {
+            switch (LanguageSwap.Current)
+            {
+                case "PT": nextButtonText.text = "Seguinte"; break;
+                case "ES": nextButtonText.text = "Siguiente"; break;
+                case "DE": nextButtonText.text = "Weiter"; break;
+                case "SK": nextButtonText.text = "Ďalej"; break;
+                default: nextButtonText.text = "Next"; break;
+            }
             nextButton.onClick.AddListener(NextDialogue);
         }
 
+        switch (LanguageSwap.Current)
+        {
+            case "PT": housemanipulation.text = "Manipulação da Casa"; break;
+            case "ES": housemanipulation.text = "Alternar manipulación del modelo"; break;
+            case "DE": housemanipulation.text = "Steuerung umschalten"; break;
+            case "SK": housemanipulation.text = "Manipulácia s modelom"; break;
+            default: housemanipulation.text = "Model Manipulation Toggle"; break;
+        }
+
         // Start with the first dialogue
+        ApplyLanguage();
         StartDialogue();
     }
 
@@ -94,6 +128,18 @@ public class chatcontroll : MonoBehaviour
         dialoguePanel.SetActive(true);
         currentDialogueIndex = 0;
         ShowDialogue(currentDialogueIndex);
+    }
+
+    private void ApplyLanguage()
+    {
+        switch (LanguageSwap.Current)
+        {
+            case "PT": dialogues = dialogues_PT; break;
+            case "ES": dialogues = dialogues_ES; break;
+            case "DE": dialogues = dialogues_DE; break;
+            case "SK": dialogues = dialogues_SK; break;
+            default: dialogues = dialogues_EN; break;
+        }
     }
 
     private void FindSeasonObjectsInHierarchy(GameObject parent)

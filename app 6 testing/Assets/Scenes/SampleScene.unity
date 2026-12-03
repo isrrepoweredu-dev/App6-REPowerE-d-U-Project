@@ -190,6 +190,296 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &44906830
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 44906831}
+  - component: {fileID: 44906833}
+  - component: {fileID: 44906832}
+  - component: {fileID: 44906834}
+  m_Layer: 5
+  m_Name: Toggle (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &44906831
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44906830}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.3828111, y: 2.84624, z: 1.3828111}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 257625148}
+  - {fileID: 1854004812}
+  - {fileID: 667244482}
+  m_Father: {fileID: 1242831002}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -223, y: 143}
+  m_SizeDelta: {x: 256.5465, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &44906832
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44906830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1f826103cee33b469ee37a7e39f9e48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioEN: {fileID: 8300000, guid: ff58e904b7c230d42860b41138b02594, type: 3}
+  audioPT: {fileID: 8300000, guid: 1c651b799b242f74bb0e024078851a0f, type: 3}
+  audioES: {fileID: 8300000, guid: cec1fac2ec48ae5498d3113a1135bc87, type: 3}
+  audioDE: {fileID: 8300000, guid: da794151f52f24447abda756682bdfe7, type: 3}
+  audioSK: {fileID: 8300000, guid: 21ecdbca30346ad47ad33bc06e627486, type: 3}
+  narratorButtonText: {fileID: 667244483}
+--- !u!114 &44906833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44906830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 0
+  m_Colors:
+    m_NormalColor: {r: 1, g: 0.9104482, b: 0, a: 1}
+    m_HighlightedColor: {r: 0, g: 0.15657902, b: 1, a: 1}
+    m_PressedColor: {r: 1, g: 0, b: 0.78853893, a: 1}
+    m_SelectedColor: {r: 0, g: 1, b: 0.116413355, a: 1}
+    m_DisabledColor: {r: 1, g: 0, b: 0.0034427643, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1854004813}
+  toggleTransition: 1
+  graphic: {fileID: 122975244}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 44906832}
+        m_TargetAssemblyTypeName: NarratorAudio, Assembly-CSharp
+        m_MethodName: ToggleNarration
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_IsOn: 1
+--- !u!82 &44906834
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 44906830}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!1 &122975242
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 122975243}
+  - component: {fileID: 122975245}
+  - component: {fileID: 122975244}
+  m_Layer: 5
+  m_Name: Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &122975243
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122975242}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1854004812}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &122975244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122975242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 95e525be162200f44985f4c8113542a0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &122975245
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122975242}
+  m_CullTransparentMesh: 1
 --- !u!1 &124033491
 GameObject:
   m_ObjectHideFlags: 0
@@ -386,6 +676,81 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &257625147
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 257625148}
+  - component: {fileID: 257625150}
+  - component: {fileID: 257625149}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &257625148
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257625147}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 44906831}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 128.66782, y: -9.999998}
+  m_SizeDelta: {x: 266.0603, y: 28.0536}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &257625149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257625147}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6039216}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 538d74e6d602e9d4a953ae8fcd839da5, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &257625150
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257625147}
+  m_CullTransparentMesh: 1
 --- !u!1 &312695557
 GameObject:
   m_ObjectHideFlags: 0
@@ -508,7 +873,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 792.07, y: -123}
+  m_AnchoredPosition: {x: 691, y: -123}
   m_SizeDelta: {x: 523.5461, y: 371.8444}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &318578529
@@ -655,6 +1020,140 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &667244481
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 667244482}
+  - component: {fileID: 667244484}
+  - component: {fileID: 667244483}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &667244482
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 667244481}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 0.76667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 44906831}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 162.1, y: -9.9}
+  m_SizeDelta: {x: 190.166, y: 17}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &667244483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 667244481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Play Narrator Explanation
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &667244484
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 667244481}
+  m_CullTransparentMesh: 1
 --- !u!1 &669769027
 GameObject:
   m_ObjectHideFlags: 0
@@ -1918,8 +2417,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1992,6 +2491,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1776337165}
+  - {fileID: 44906831}
   - {fileID: 1820067747}
   - {fileID: 318578528}
   m_Father: {fileID: 0}
@@ -2420,7 +2920,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -285, y: 247}
+  m_AnchoredPosition: {x: -223, y: 238}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &1820067745
@@ -2441,7 +2941,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2449,7 +2949,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchorMin.y
@@ -2465,15 +2965,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.9102698
+      value: 0.78687364
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.9102698
+      value: 0.78687364
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.9102698
+      value: 0.78687364
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2505,11 +3005,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 481
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -483.33
+      value: -486.35
       objectReference: {fileID: 0}
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2522,6 +3022,14 @@ PrefabInstance:
     - target: {fileID: 20241741330808201, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914782865416606947, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_fontSize
+      value: 22
+      objectReference: {fileID: 0}
+    - target: {fileID: 5914782865416606947, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 22
       objectReference: {fileID: 0}
     - target: {fileID: 6858189054161051213, guid: ad37f27a9c97aaa429753db1100829ae, type: 3}
       propertyPath: m_Name
@@ -2650,6 +3158,82 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1822550098}
   m_CullTransparentMesh: 1
+--- !u!1 &1854004811
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1854004812}
+  - component: {fileID: 1854004814}
+  - component: {fileID: 1854004813}
+  m_Layer: 5
+  m_Name: Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1854004812
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1854004811}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 122975243}
+  m_Father: {fileID: 44906831}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 30.9169, y: -10}
+  m_SizeDelta: {x: 61.8339, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1854004813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1854004811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 95e525be162200f44985f4c8113542a0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1854004814
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1854004811}
+  m_CullTransparentMesh: 1
 --- !u!1 &1873664851
 GameObject:
   m_ObjectHideFlags: 0
@@ -2683,6 +3267,7 @@ MonoBehaviour:
   dialogueText: {fileID: 1820067749}
   nextButton: {fileID: 1820067748}
   nextButtonText: {fileID: 1820067746}
+  housemanipulation: {fileID: 1150403233}
   imagePanel: {fileID: 318578527}
   imageOnPanel: {fileID: 1745475131}
   highlightMaterial: {fileID: 2100000, guid: 990a06ffeda43734e864d545330e132e, type: 2}
@@ -2708,6 +3293,648 @@ MonoBehaviour:
   typingSpeed: 1e-31
   riseHeight: 0.3
   riseSpeed: 0.2
+  dialogues_EN:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - In this AR application, users will be guided through inspection procedures for
+    a residential air-to-air heat pump system. The application presents interactive
+    3D models to support learning and hands-on visualization of the system's main
+    components and their functions.
+  - "You will be guided step-by-step through inspection and maintenance of the system\u2019s
+    key components. Let\u2019s begin with the outdoor heat pump unit."
+  - The outer casing encloses and protects all internal components of the outdoor
+    unit. It shields the system from rain, dust, impact, and temperature fluctuations.
+    It also provides structural support for mounting and handling.
+  - During inspection, the user should look for signs of physical damage such as
+    dents, corrosion, or missing screws. Panels should be properly aligned and tightly
+    secured. Any deformation or rust may compromise protection and ventilation.
+  - The protective grille covers the fan area while allowing airflow through the
+    unit. It prevents foreign objects, leaves, or animals from entering and damaging
+    internal components. Maintaining clear airflow through this area is critical
+    for heat exchange.
+  - Inspect the grille for cracks, warping, or clogged openings caused by debris
+    buildup. Ensure that it is securely fastened and not obstructing the fan blades.
+    Cleaning may be required to restore full airflow efficiency.
+  - "The propeller fan pulls air across the heat exchanger to remove heat from the
+    refrigerant. It plays a vital role in maintaining the unit\u2019s cooling performance.
+    The fan must rotate freely at consistent speeds to ensure efficient operation."
+  - The user should examine the fan blades for cracks, bending, or imbalance. Spin
+    the fan gently to confirm smooth rotation without resistance or noise. Any visible
+    damage may reduce airflow or lead to motor strain.
+  - The fan motor powers the propeller to drive air through the unit during operation.
+    It is an electric motor that must perform reliably in outdoor conditions. It
+    connects to the control system and responds to cooling demands.
+  - Visually inspect the motor for rust, burn marks, or loose mounting. Check electrical
+    terminals for corrosion or frayed wires. During testing, unusual noise or heat
+    may indicate failure or wear.
+  - The heat exchanger coil transfers heat from the refrigerant to the outside air.
+    It consists of metal fins and tubing that allow efficient thermal exchange. Clean
+    airflow across this surface is essential for system performance.
+  - Check the coil for dirt, dust, or bent fins that may block airflow. Use a coil
+    brush or cleaner if buildup is present. Also look for signs of corrosion or refrigerant
+    leaks around the tubing.
+  - The compressor circulates and pressurizes refrigerant through the system. It
+    is considered the heart of the heat pump, enabling the heating and cooling cycle.
+    The compressor converts low-pressure gas into high-pressure vapor.
+  - Listen for loud or irregular sounds while the unit is running. Touch the casing
+    to check for excessive vibration or heat. Inspect the thick black discharge line
+    for secure attachment and insulation wear.
+  - The capacitor stores and releases electrical energy to start and run the compressor
+    and fan motor. It provides a boost during startup and stabilizes voltage during
+    operation. A functional capacitor is essential for consistent system performance.
+  - Look for bulging, oil leakage, or discoloration - signs of capacitor failure.
+    Ensure terminals are tight and not corroded. Testing with a multimeter can confirm
+    correct capacitance values.
+  - Wires and tubes connect the key electrical and refrigerant components within
+    the outdoor unit. The thick black tube from the compressor handles high-pressure
+    refrigerant. Smaller wires and tubes connect the capacitor, motor, and other
+    elements.
+  - Check all visible wiring for burns, cuts, or loosened connectors. Inspect tubes
+    for kinks, cracks, or signs of refrigerant leaks. Ensure cable routing avoids
+    pinching or contact with hot surfaces.
+  - These external cables deliver power and control signals to the outdoor unit.
+    Typically, the black wires carry power while the blue wire may serve for communication
+    or grounding. They enter the unit through weatherproof ports.
+  - Ensure all cables are securely connected and the insulation is intact. Look for
+    signs of wear, melting, or water intrusion at entry points. Proper sealing prevents
+    electrical hazards and system faults.
+  - We will now switch from the outdoor unit to visualizing the indoor unit of the
+    air-to-air heat pump system. This component is installed inside the building
+    and is responsible for circulating conditioned air into the room.
+  - In the next steps, users will be guided through the inspection and maintenance
+    steps of key elements of the indoor unit, including the outer casing, air filters
+    and air outlet flap.
+  - The outer casing houses all internal components of the indoor air conditioning
+    unit. It protects the electronics, filters, fan, and evaporator from dust and
+    damage. It also provides a clean and finished appearance for indoor installation.
+  - Inspect the casing for cracks, stains, or loose panels. Ensure that the unit
+    is properly mounted on the wall and sits level. Check that there are no unusual
+    vibrations or air leaks around the edges.
+  - The front panel opens to reveal the air filters, which trap dust and particles
+    from incoming room air. Clean air passes through to the cooling coil for circulation.
+    Maintaining clean filters is essential for healthy indoor air and system efficiency.
+  - Open the front panel carefully and remove the filters. Check for dust buildup,
+    discoloration, or mold spots. Filters should be cleaned regularly and replaced
+    when visibly worn or damaged.
+  - The lower flap is the air outlet, where cooled or heated air is released into
+    the room. It opens automatically when the unit is powered on, directing airflow.
+    Some models allow the direction and angle of this airflow to be adjusted.
+  - Ensure that the flap opens and closes smoothly without resistance. Inspect the
+    hinges and check for dust or blockages at the air vent. If airflow seems weak
+    or noisy, internal cleaning may be required.
+  - The indoor and outdoor units of the heat pump system work together to regulate
+    indoor temperature throughout the year.
+  - In cooling mode, typically during summer, the indoor unit absorbs heat from the
+    room and transfers it to the outdoor unit, which releases it into the outside
+    air.
+  - In heating mode, during winter, the process is reversed - the outdoor unit extracts
+    heat from the outside air and delivers it indoors through the indoor unit.
+  - A smart thermostat coordinates this entire process by monitoring indoor temperature
+    and sending signals to control heating or cooling.
+  - It ensures efficient operation by adjusting the system based on user preferences,
+    schedules, or real-time weather data. Together, the outdoor unit, indoor unit,
+    and thermostat maintain comfort and optimize energy use year-round.
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Nesta aplica\xE7\xE3o de Realidade Aumentada (RA), os utilizadores ser\xE3o
+    guiados atrav\xE9s de procedimentos de inspe\xE7\xE3o de um sistema residencial
+    de bomba de calor ar-ar. A aplica\xE7\xE3o apresenta modelos 3D interativos para
+    apoiar a aprendizagem e a visualiza\xE7\xE3o pr\xE1tica dos principais componentes
+    do sistema e das respetivas fun\xE7\xF5es."
+  - "Ser\xE1s guiado passo a passo na inspe\xE7\xE3o e manuten\xE7\xE3o dos principais
+    componentes do sistema. Vamos come\xE7ar pela unidade exterior da bomba de calor."
+  - "O revestimento exterior envolve e protege todos os componentes internos da unidade
+    exterior. Isola o sistema da chuva, poeiras, impactos e varia\xE7\xF5es de temperatura.
+    Proporciona tamb\xE9m suporte estrutural para a sua montagem e manuseamento."
+  - "Durante a inspe\xE7\xE3o, o utilizador deve verificar sinais de danos f\xEDsicos,
+    como amolgadelas, corros\xE3o ou parafusos em falta. Os pain\xE9is devem estar
+    devidamente alinhados e bem fixos. Qualquer deforma\xE7\xE3o ou ferrugem pode
+    comprometer a prote\xE7\xE3o e a ventila\xE7\xE3o do sistema."
+  - "A grelha de prote\xE7\xE3o cobre a zona da ventoinha, permitindo ao mesmo tempo
+    a passagem de ar pela unidade. Evita a entrada de objetos estranhos, folhas ou
+    animais que possam danificar os componentes internos. Manter esta \xE1rea desobstru\xEDda
+    \xE9 fundamental para garantir uma troca de calor eficiente."
+  - "Inspeciona a grelha \xE0 procura de fissuras, deforma\xE7\xF5es ou aberturas
+    obstru\xEDdas devido ao ac\xFAmulo de detritos. Garante que est\xE1 bem fixa
+    e que n\xE3o interfere com as p\xE1s da ventoinha. Pode ser necess\xE1rio realizar
+    uma limpeza para restabelecer a efici\xEAncia total do fluxo de ar."
+  - "A ventoinha com h\xE9lice puxa o ar atrav\xE9s do permutador de calor para remover
+    o calor do fluido refrigerante. Desempenha um papel essencial na manuten\xE7\xE3o
+    do desempenho de arrefecimento da unidade. A ventoinha deve rodar livremente
+    e a velocidades constantes para garantir um funcionamento eficiente."
+  - "O utilizador deve examinar as p\xE1s da ventoinha \xE0 procura de fissuras,
+    empenos ou desequil\xEDbrios. Rodar suavemente a ventoinha para confirmar uma
+    rota\xE7\xE3o fluida, sem resist\xEAncia nem ru\xEDdo. Qualquer dano vis\xEDvel
+    pode reduzir o fluxo de ar ou causar esfor\xE7o excessivo no motor."
+  - "O motor da ventoinha aciona a h\xE9lice para impulsionar o ar atrav\xE9s da
+    unidade durante o funcionamento. Trata-se de um motor el\xE9trico que deve garantir
+    um desempenho fi\xE1vel em condi\xE7\xF5es exteriores. Est\xE1 ligado ao sistema
+    de controlo e responde \xE0s necessidades de arrefecimento."
+  - "Inspeciona visualmente o motor \xE0 procura de ferrugem, marcas de queimadura
+    ou fixa\xE7\xF5es soltas. Verifica se os terminais el\xE9tricos apresentam sinais
+    de corros\xE3o ou fios desgastados. Durante os testes, ru\xEDdos anormais ou
+    aquecimento excessivo podem indicar avaria ou desgaste.\r"
+  - "A serpentina do permutador de calor transfere o calor do fluido refrigerante
+    para o ar exterior. \xC9 composta por aletas met\xE1licas e tubagens que permitem
+    uma troca t\xE9rmica eficiente. Um fluxo de ar limpo sobre esta superf\xEDcie
+    \xE9 essencial para o desempenho do sistema."
+  - "Verifica se a serpentina apresenta sujidade, p\xF3 ou aletas dobradas que possam
+    obstruir o fluxo de ar. Utiliza uma escova pr\xF3pria ou um produto de limpeza
+    adequado caso haja acumula\xE7\xE3o. Observa tamb\xE9m sinais de corros\xE3o
+    ou fugas de fluido refrigerante junto \xE0 tubagem."
+  - "O compressor circula e pressuriza o fluido refrigerante atrav\xE9s do sistema.
+    \xC9 considerado o cora\xE7\xE3o da bomba de calor, permitindo o ciclo de aquecimento
+    e arrefecimento. O compressor converte o g\xE1s de baixa press\xE3o em vapor
+    de alta press\xE3o."
+  - "Ouve se h\xE1 ru\xEDdos fortes ou irregulares enquanto a unidade est\xE1 em
+    funcionamento. Toca no revestimento para verificar se h\xE1 vibra\xE7\xF5es excessivas
+    ou aquecimento anormal. Inspeciona o tubo de descarga preto e espesso para garantir
+    que est\xE1 bem fixo e sem desgaste no isolamento."
+  - "O condensador armazena e liberta energia el\xE9trica para arrancar e manter
+    em funcionamento o compressor e o motor da ventoinha. Fornece um impulso durante
+    o arranque e estabiliza a tens\xE3o durante a opera\xE7\xE3o. Um condensador
+    funcional \xE9 essencial para o desempenho consistente do sistema."
+  - "Procura sinais de avaria no condensador, como incha\xE7o, fugas de \xF3leo ou
+    descolora\xE7\xE3o. Garante que os terminais est\xE3o bem apertados e sem corros\xE3o.
+    A medi\xE7\xE3o com um mult\xEDmetro pode confirmar se os valores de capacit\xE2ncia
+    est\xE3o corretos."
+  - "Os fios e tubos ligam os principais componentes el\xE9tricos e do circuito de
+    refrigera\xE7\xE3o dentro da unidade exterior. O tubo preto e espesso proveniente
+    do compressor transporta o fluido refrigerante a alta press\xE3o. Fios e tubos
+    mais pequenos ligam o condensador, o motor e outros elementos do sistema."
+  - "Verifica todos os cabos vis\xEDveis \xE0 procura de sinais de queimadura, cortes
+    ou conectores soltos. Inspeciona os tubos para detetar dobras, fissuras ou ind\xEDcios
+    de fugas de fluido refrigerante. Garante que a disposi\xE7\xE3o dos cabos evita
+    estrangulamentos ou contacto com superf\xEDcies quentes."
+  - "Estes cabos externos fornecem energia e sinais de controlo \xE0 unidade exterior.
+    Tipicamente, os fios pretos transportam a alimenta\xE7\xE3o el\xE9trica, enquanto
+    o fio azul pode ser utilizado para comunica\xE7\xE3o ou liga\xE7\xE3o \xE0 terra.
+    Entram na unidade atrav\xE9s de portas estanques \xE0 prova de intemp\xE9ries."
+  - "Garante que todos os cabos est\xE3o bem ligados e que o isolamento est\xE1 intacto.
+    Verifica sinais de desgaste, derretimento ou infiltra\xE7\xE3o de \xE1gua nos
+    pontos de entrada. Uma veda\xE7\xE3o adequada previne riscos el\xE9tricos e falhas
+    no sistema."
+  - "Vamos agora passar da unidade exterior para a visualiza\xE7\xE3o da unidade
+    interior do sistema de bomba de calor ar-ar. Este componente est\xE1 instalado
+    no interior do edif\xEDcio e \xE9 respons\xE1vel por fazer circular o ar climatizado
+    para dentro da divis\xE3o."
+  - "Nos passos seguintes, os utilizadores ser\xE3o guiados atrav\xE9s das etapas
+    de inspe\xE7\xE3o e manuten\xE7\xE3o dos principais elementos da unidade interior,
+    incluindo o revestimento exterior, os filtros de ar e a pala de sa\xEDda do ar."
+  - "O revestimento exterior aloja todos os componentes internos da unidade interior
+    do ar condicionado. Protege a eletr\xF3nica, os filtros, a ventoinha e o evaporador
+    contra o p\xF3 e eventuais danos. Tamb\xE9m proporciona um aspeto limpo e acabado
+    para a instala\xE7\xE3o no interior da habita\xE7\xE3o."
+  - "Inspeciona o revestimento \xE0 procura de fissuras, manchas ou pain\xE9is soltos.
+    Garante que a unidade est\xE1 corretamente fixada \xE0 parede e nivelada. Verifica
+    se n\xE3o existem vibra\xE7\xF5es anormais ou fugas de ar nas extremidades."
+  - "O painel frontal abre-se para revelar os filtros de ar, que ret\xEAm o p\xF3
+    e as part\xEDculas do ar proveniente da divis\xE3o. O ar limpo passa depois para
+    a serpentina de arrefecimento, onde \xE9 climatizado e recirculado. Manter os
+    filtros limpos \xE9 essencial para garantir uma boa qualidade do ar interior
+    e a efici\xEAncia do sistema."
+  - "Abre cuidadosamente o painel frontal e retira os filtros. Verifica se h\xE1
+    acumula\xE7\xE3o de p\xF3, descolora\xE7\xE3o ou manchas de bolor. Os filtros
+    devem ser limpos regularmente e substitu\xEDdos quando apresentarem desgaste
+    vis\xEDvel ou danos."
+  - "A pala inferior \xE9 a sa\xEDda de ar, por onde o ar arrefecido ou aquecido
+    \xE9 libertado para a divis\xE3o. Abre-se automaticamente quando a unidade \xE9
+    ligada, direcionando o fluxo de ar. Alguns modelos permitem ajustar a dire\xE7\xE3o
+    e o \xE2ngulo deste fluxo para maior conforto."
+  - "Garante que a pala abre e fecha suavemente, sem resist\xEAncia. Inspeciona as
+    dobradi\xE7as e verifica se existem poeiras ou obstru\xE7\xF5es na grelha de
+    sa\xEDda de ar. Se o fluxo de ar parecer fraco ou ruidoso, poder\xE1 ser necess\xE1ria
+    uma limpeza interna."
+  - As unidades interior e exterior do sistema de bomba de calor funcionam em conjunto
+    para regular a temperatura interior ao longo de todo o ano.
+  - "Em modo de arrefecimento, normalmente durante o ver\xE3o, a unidade interior
+    absorve o calor da divis\xE3o e transfere-o para a unidade exterior, que o liberta
+    para o ar exterior."
+  - "Em modo de aquecimento, durante o inverno, o processo \xE9 invertido \u2013
+    a unidade exterior extrai calor do ar exterior e transfere-o para o interior
+    atrav\xE9s da unidade interior."
+  - "Um term\xF3stato inteligente coordena todo este processo ao monitorizar a temperatura
+    interior e enviar sinais para controlar o aquecimento ou a refrigera\xE7\xE3o."
+  - "Garante um funcionamento eficiente ao ajustar o sistema com base nas prefer\xEAncias
+    do utilizador, hor\xE1rios definidos ou dados meteorol\xF3gicos em tempo real.
+    Em conjunto, a unidade exterior, a unidade interior e o term\xF3stato mant\xEAm
+    o conforto e otimizam o consumo de energia durante todo o ano."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo."
+  - "En esta aplicaci\xF3n de Realidad Aumentada, se guiar\xE1 a los usuarios a trav\xE9s
+    de los procedimientos de inspecci\xF3n de un sistema residencial de bomba de
+    calor aire-aire. La aplicaci\xF3n presenta modelos 3D interactivos para facilitar
+    el aprendizaje y la visualizaci\xF3n pr\xE1ctica de los componentes principales
+    del sistema y sus funciones."
+  - "Se le guiar\xE1 paso a paso a trav\xE9s de la inspecci\xF3n y el mantenimiento
+    de los componentes clave del sistema. Comencemos con la unidad de bomba de calor
+    exterior."
+  - "La carcasa exterior recubre y protege todos los componentes internos de la unidad
+    exterior. Protege el sistema de la lluvia, el polvo, los golpes y las fluctuaciones
+    de temperatura. Tambi\xE9n proporciona soporte estructural para el montaje y
+    la manipulaci\xF3n."
+  - "Durante la inspecci\xF3n, el usuario debe buscar signos de da\xF1os f\xEDsicos,
+    como abolladuras, corrosi\xF3n o tornillos faltantes. Los paneles deben estar
+    correctamente alineados y bien fijados. Cualquier deformaci\xF3n u \xF3xido puede
+    comprometer la protecci\xF3n y la ventilaci\xF3n."
+  - "La rejilla protectora cubre la zona del ventilador y permite que el aire circule
+    por la unidad. Evita que entren objetos extra\xF1os, hojas o animales y da\xF1en
+    los componentes internos. Mantener un flujo de aire limpio en esta zona es fundamental
+    para el intercambio de calor."
+  - "Inspeccione la rejilla en busca de grietas, deformaciones o aberturas obstruidas
+    por la acumulaci\xF3n de residuos. Aseg\xFArese de que est\xE9 bien fijada y
+    que no obstruya las aspas del ventilador. Es posible que sea necesario limpiarlo
+    para restablecer la eficiencia total del flujo de aire."
+  - "El ventilador de h\xE9lice impulsa el aire a trav\xE9s del intercambiador de
+    calor para eliminar el calor del refrigerante. Desempe\xF1a un papel fundamental
+    en el mantenimiento del rendimiento de refrigeraci\xF3n de la unidad. El ventilador
+    debe girar libremente a velocidades constantes para garantizar un funcionamiento
+    eficiente."
+  - "El usuario debe examinar las aspas del ventilador para detectar grietas, deformaciones
+    o desequilibrios. Gire el ventilador suavemente para confirmar que gira con suavidad,
+    sin resistencia ni ruido. Cualquier da\xF1o visible puede reducir el flujo de
+    aire o provocar una sobrecarga del motor."
+  - "El motor del ventilador acciona la h\xE9lice para impulsar el aire a trav\xE9s
+    de la unidad durante su funcionamiento. Se trata de un motor el\xE9ctrico que
+    debe funcionar de forma fiable en condiciones exteriores. Se conecta al sistema
+    de control y responde a las demandas de refrigeraci\xF3n."
+  - "Inspeccione visualmente el motor en busca de \xF3xido, marcas de quemaduras
+    o montaje suelto. Compruebe que los terminales el\xE9ctricos no presenten corrosi\xF3n
+    ni cables pelados. Durante la prueba, cualquier ruido o calor inusual puede indicar
+    un fallo o desgaste."
+  - "La bobina del intercambiador de calor transfiere el calor del refrigerante al
+    aire exterior. Est\xE1 compuesta por aletas met\xE1licas y tubos que permiten
+    un intercambio t\xE9rmico eficiente. Es esencial que el flujo de aire limpio
+    atraviese esta superficie para garantizar el rendimiento del sistema."
+  - "Compruebe si hay suciedad, polvo o aletas dobladas en la bobina que puedan bloquear
+    el flujo de aire. Utilice un cepillo o limpiador para bobinas si hay acumulaci\xF3n
+    de suciedad. Compruebe tambi\xE9n si hay signos de corrosi\xF3n o fugas de refrigerante
+    alrededor de los tubos."
+  - "El compresor hace circular y presuriza el refrigerante a trav\xE9s del sistema.
+    Se considera el coraz\xF3n de la bomba de calor, ya que permite el ciclo de calefacci\xF3n
+    y refrigeraci\xF3n. El compresor convierte el gas a baja presi\xF3n en vapor
+    a alta presi\xF3n."
+  - "Preste atenci\xF3n a cualquier sonido fuerte o irregular mientras la unidad
+    est\xE1 en funcionamiento. Toque la carcasa para comprobar si hay vibraciones
+    o calor excesivos. Inspeccione la gruesa l\xEDnea de descarga negra para comprobar
+    que est\xE1 bien fijada y que el aislamiento no presenta desgaste."
+  - "El condensador almacena y libera energ\xEDa el\xE9ctrica para arrancar y hacer
+    funcionar el compresor y el motor del ventilador. Proporciona un impulso durante
+    el arranque y estabiliza el voltaje durante el funcionamiento. Un condensador
+    funcional es esencial para un rendimiento constante del sistema."
+  - "Busque abultamientos, fugas de aceite o decoloraci\xF3n, que son signos de fallo
+    del condensador. Aseg\xFArese de que los terminales est\xE9n bien apretados y
+    no est\xE9n corro\xEDdos. Se pueden comprobar los valores correctos de capacitancia
+    con un mult\xEDmetro."
+  - "Los cables y tubos conectan los componentes el\xE9ctricos y refrigerantes clave
+    dentro de la unidad exterior. El tubo negro grueso del compresor maneja el refrigerante
+    a alta presi\xF3n. Los cables y tubos m\xE1s peque\xF1os conectan el condensador,
+    el motor y otros elementos."
+  - "Compruebe que no haya quemaduras, cortes ni conectores sueltos en todos los
+    cables visibles. Inspeccione los tubos en busca de dobleces, grietas o signos
+    de fugas de refrigerante. Aseg\xFArese de que el recorrido de los cables evite
+    pellizcos o el contacto con superficies calientes."
+  - "Estos cables externos suministran energ\xEDa y se\xF1ales de control a la unidad
+    exterior. Normalmente, los cables negros transportan la energ\xEDa, mientras
+    que el cable azul puede servir para la comunicaci\xF3n o la conexi\xF3n a tierra.
+    Entran en la unidad a trav\xE9s de puertos resistentes a la intemperie."
+  - "Aseg\xFArese de que todos los cables est\xE9n bien conectados y que el aislamiento
+    est\xE9 intacto. Busque signos de desgaste, derretimiento o entrada de agua en
+    los puntos de entrada. Un sellado adecuado evita riesgos el\xE9ctricos y fallos
+    en el sistema."
+  - "Ahora pasaremos de la unidad exterior a visualizar la unidad interior del sistema
+    de bomba de calor aire-aire. Este componente se instala dentro del edificio y
+    se encarga de hacer circular el aire acondicionado por la habitaci\xF3n."
+  - "En los siguientes pasos, se guiar\xE1 a los usuarios a trav\xE9s de los pasos
+    de inspecci\xF3n y mantenimiento de los elementos clave de la unidad interior,
+    incluyendo la carcasa exterior, los filtros de aire y la compuerta de salida
+    de aire."
+  - "La carcasa exterior alberga todos los componentes internos de la unidad de aire
+    acondicionado interior. Protege los componentes electr\xF3nicos, los filtros,
+    el ventilador y el evaporador del polvo y los da\xF1os. Adem\xE1s, proporciona
+    un aspecto limpio y acabado para la instalaci\xF3n en interiores."
+  - "Inspeccione la carcasa en busca de grietas, manchas o paneles sueltos. Aseg\xFArese
+    de que la unidad est\xE9 correctamente montada en la pared y nivelada. Compruebe
+    que no haya vibraciones inusuales ni fugas de aire alrededor de los bordes."
+  - "El panel frontal se abre para revelar los filtros de aire, que atrapan el polvo
+    y las part\xEDculas del aire que entra en la habitaci\xF3n. El aire limpio pasa
+    a trav\xE9s del serpent\xEDn de refrigeraci\xF3n para su circulaci\xF3n. Mantener
+    los filtros limpios es esencial para un aire interior saludable y la eficiencia
+    del sistema."
+  - "Abra con cuidado el panel frontal y retire los filtros. Compruebe si hay acumulaci\xF3n
+    de polvo, decoloraci\xF3n o manchas de moho. Los filtros deben limpiarse con
+    regularidad y sustituirse cuando est\xE9n visiblemente desgastados o da\xF1ados."
+  - "La compuerta inferior es la salida de aire, por donde se libera el aire enfriado
+    o calentado en la habitaci\xF3n. Se abre autom\xE1ticamente cuando se enciende
+    la unidad, dirigiendo el flujo de aire. Algunos modelos permiten ajustar la direcci\xF3n
+    y el \xE1ngulo de este flujo de aire."
+  - "Aseg\xFArese de que la trampilla se abre y se cierra suavemente sin resistencia.
+    Inspeccione las bisagras y compruebe si hay polvo u obstrucciones en la rejilla
+    de ventilaci\xF3n. Si el flujo de aire parece d\xE9bil o ruidoso, es posible
+    que sea necesario limpiar el interior."
+  - "Las unidades interiores y exteriores del sistema de bomba de calor funcionan
+    conjuntamente para regular la temperatura interior durante todo el a\xF1o."
+  - "En modo refrigeraci\xF3n, normalmente durante el verano, la unidad interior
+    absorbe el calor de la habitaci\xF3n y lo transfiere a la unidad exterior, que
+    lo libera al aire exterior."
+  - "En modo calefacci\xF3n, durante el invierno, el proceso se invierte: la unidad
+    exterior extrae calor del aire exterior y lo distribuye en el interior a trav\xE9s
+    de la unidad interior."
+  - "Un termostato inteligente coordina todo este proceso supervisando la temperatura
+    interior y enviando se\xF1ales para controlar la calefacci\xF3n o la refrigeraci\xF3n."
+  - "Garantiza un funcionamiento eficiente ajustando el sistema en funci\xF3n de
+    las preferencias del usuario, los horarios o los datos meteorol\xF3gicos en tiempo
+    real. Juntos, la unidad exterior, la unidad interior y el termostato mantienen
+    el confort y optimizan el consumo energ\xE9tico durante todo el a\xF1o."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "In dieser AR-Anwendung werden die Benutzer durch Inspektionsprozeduren f\xFCr
+    ein Luft-Luft-W\xE4rmepumpensystem gef\xFChrt. Die Anwendung stellt interaktive
+    3D-Modelle bereit, die das Lernen und die anschauliche Darstellung der Hauptkomponenten
+    und ihrer Funktionen unterst\xFCtzen."
+  - "Sie werden Schritt f\xFCr Schritt durch die Inspektion und Wartung der wichtigsten
+    Komponenten des Systems gef\xFChrt. Beginnen wir mit der Au\xDFeneinheit der
+    W\xE4rmepumpe."
+  - "Das Au\xDFengeh\xE4use umschlie\xDFt und sch\xFCtzt alle internen Bauteile der
+    Au\xDFeneinheit. Es sch\xFCtzt das System vor Regen, Staub, St\xF6\xDFen und
+    Temperaturschwankungen und bietet zudem strukturelle Unterst\xFCtzung f\xFCr
+    die Montage und Handhabung."
+  - "Bei der Inspektion sollte der Anwender nach Anzeichen physischer Besch\xE4digungen
+    wie Beulen, Korrosion oder fehlenden Schrauben suchen. Verkleidungen sollten
+    richtig ausgerichtet und fest verschraubt sein. Jede Verformung oder Rostbildung
+    kann den Schutz und die Bel\xFCftung beeintr\xE4chtigen."
+  - "Das Schutzgitter bedeckt den Bereich des L\xFCfters und l\xE4sst gleichzeitig
+    Luft durch die Einheit str\xF6men. Es verhindert, dass Fremdk\xF6rper, Laub oder
+    Tiere eindringen und interne Bauteile besch\xE4digen. Eine freie Luftstr\xF6mung
+    durch diesen Bereich ist f\xFCr den W\xE4rmeaustausch von entscheidender Bedeutung."
+  - "Untersuchen Sie das Gitter auf Risse, Verformungen oder verstopfte \xD6ffnungen
+    durch angesammelten Schmutz. Stellen Sie sicher, dass es sicher befestigt ist
+    und die L\xFCfterfl\xFCgel nicht behindert. Gegebenenfalls ist eine Reinigung
+    erforderlich, um die volle Effizienz des Luftstroms wiederherzustellen."
+  - "Der Propellerl\xFCfter saugt Luft durch den W\xE4rmetauscher, um dem K\xE4ltemittel
+    W\xE4rme zu entziehen. Er spielt eine entscheidende Rolle f\xFCr die K\xFChlleistung
+    der Anlage. Der L\xFCfter muss sich frei und mit gleichm\xE4\xDFiger Geschwindigkeit
+    drehen k\xF6nnen, damit das System effizient arbeitet."
+  - "Der Pr\xFCfer sollte die L\xFCfterfl\xFCgel sorgf\xE4ltig auf Risse, Verformungen
+    oder Unwuchten pr\xFCfen. Durch vorsichtiges Ansto\xDFen l\xE4sst sich testen,
+    ob sich der L\xFCfter leichtg\xE4ngig und ohne Ger\xE4usche dreht. Jede sichtbare
+    Besch\xE4digung kann den Luftstrom verringern oder den Motor st\xE4rker belasten."
+  - "Der L\xFCftermotor treibt den Propeller an und sorgt daf\xFCr, dass w\xE4hrend
+    des Betriebs ausreichend Luft durch das Ger\xE4t str\xF6mt. Es handelt sich um
+    einen Elektromotor, der zuverl\xE4ssig unter verschiedenen Witterungsbedingungen
+    funktionieren muss. Er ist mit dem Steuersystem der W\xE4rmepumpe verbunden und
+    reagiert auf die jeweiligen K\xFChl- oder Heizanforderungen."
+  - "Bei der Sichtpr\xFCfung sollte der Pr\xFCfer nach Rost, Schmorspuren oder locker
+    sitzenden Befestigungen Ausschau halten. Auch die elektrischen Anschl\xFCsse
+    m\xFCssen \xFCberpr\xFCft werden \u2013 Korrosion oder besch\xE4digte Kabel k\xF6nnen
+    zu Fehlfunktionen f\xFChren. W\xE4hrend eines Tests k\xF6nnen ungew\xF6hnliche
+    Ger\xE4usche oder \xFCberm\xE4\xDFige Erw\xE4rmung erste Hinweise auf Verschlei\xDF
+    oder einen drohenden Defekt geben."
+  - "Der W\xE4rmetauscher \xFCbertr\xE4gt die W\xE4rme vom K\xE4ltemittel an die
+    Au\xDFenluft. Er besteht aus Metalllamellen und R\xF6hren, die einen effizienten
+    W\xE4rmeaustausch erm\xF6glichen. Eine saubere, ungehinderte Luftstr\xF6mung
+    \xFCber diese Oberfl\xE4che ist entscheidend f\xFCr die Leistung der Anlage."
+  - "Pr\xFCfen Sie, ob Schmutz, Staub oder verbogene Lamellen die Luftzufuhr beeintr\xE4chtigen.
+    Falls Ablagerungen sichtbar sind, kann eine Reinigung mit einer Lamellenb\xFCrste
+    oder einem geeigneten Reiniger notwendig sein. Zudem sollte auf Korrosion oder
+    m\xF6gliche K\xE4ltemittellecks an den Rohrleitungen geachtet werden."
+  - "Der Kompressor sorgt f\xFCr die Zirkulation und Verdichtung des K\xE4ltemittels
+    im System. Er gilt als das Herz der W\xE4rmepumpe, da er den Heiz- und K\xFChlkreislauf
+    erst erm\xF6glicht. Der Kompressor wandelt K\xE4ltemittelgas von niedrigem Druck
+    in Hochdruckdampf um."
+  - "W\xE4hrend des Betriebs sollte auf laute oder ungew\xF6hnliche Ger\xE4usche
+    geachtet werden. Durch leichtes Ber\xFChren des Geh\xE4uses l\xE4sst sich pr\xFCfen,
+    ob ungew\xF6hnlich starke Vibrationen oder Hitze auftreten. Au\xDFerdem sollte
+    die dicke schwarze Druckleitung kontrolliert werden \u2013 sie muss fest sitzen
+    und darf keine Verschlei\xDFspuren an der Isolierung aufweisen."
+  - "Der Kondensator speichert und gibt elektrische Energie frei, um den Kompressor
+    und den L\xFCftermotor zu starten und zu betreiben. Er liefert beim Anlauf zus\xE4tzliche
+    Leistung und stabilisiert die Spannung w\xE4hrend des Betriebs. Ein intakter
+    Kondensator ist daher entscheidend f\xFCr den reibungslosen Ablauf des gesamten
+    Systems."
+  - "Bei der \xDCberpr\xFCfung sollte auf Ausw\xF6lbungen, \xD6laustritt oder Verf\xE4rbungen
+    geachtet werden \u2013 typische Anzeichen eines defekten Kondensators. Die Anschl\xFCsse
+    m\xFCssen fest und frei von Korrosion sein. Mit einem Multimeter l\xE4sst sich
+    der tats\xE4chliche Kapazit\xE4tswert \xFCberpr\xFCfen."
+  - "Die Kabel und Leitungen verbinden die wichtigsten elektrischen und k\xE4ltemittelf\xFChrenden
+    Komponenten der Au\xDFeneinheit. Das dicke schwarze Rohr des Kompressors transportiert
+    Hochdruck-K\xE4ltemittel, w\xE4hrend kleinere Kabel und Leitungen den Kondensator,
+    den Motor und weitere Bauteile verbinden."
+  - "Pr\xFCfen Sie Kabel auf Schmorspuren, Einschnitte oder lose Anschl\xFCsse. Kontrollieren
+    Sie Leitungen auf Knicke, Risse oder m\xF6gliche K\xE4ltemittellecks. Achten
+    Sie darauf, dass nichts eingeklemmt ist oder an hei\xDFen Teilen reibt."
+  - "Die externen Kabel liefern Strom und Steuersignale an die Au\xDFeneinheit. Schwarze
+    Leitungen f\xFChren meist die Versorgung, eine blaue Leitung kann f\xFCr Kommunikation
+    oder Erdung dienen. Sie treten \xFCber wettergesch\xFCtzte \xD6ffnungen in das
+    Ger\xE4t ein."
+  - "Stellen Sie sicher, dass die Anschl\xFCsse fest sitzen und die Isolierung unbesch\xE4digt
+    ist. \xDCberpr\xFCfen Sie besonders die Kabeldurchf\xFChrungen auf Abnutzung
+    oder Feuchtigkeit, da eine gute Abdichtung St\xF6rungen verhindert."
+  - "Wir wechseln nun zur Darstellung der Inneneinheit. Sie befindet sich im Innenraum
+    und verteilt die aufbereitete Luft im Geb\xE4ude."
+  - "Im n\xE4chsten Schritt erhalten Sie eine Anleitung zur Inspektion der wichtigsten
+    Elemente der Inneneinheit \u2013 einschlie\xDFlich Au\xDFengeh\xE4use, Luftfilter
+    und Luftauslassklappe."
+  - "Das Au\xDFengeh\xE4use der Inneneinheit sch\xFCtzt Elektronik, Filter, L\xFCfter
+    und Verdampfer vor Staub und Besch\xE4digung und sorgt f\xFCr ein sauberes Erscheinungsbild."
+  - "\xDCberpr\xFCfen Sie das Geh\xE4use auf Risse, Flecken oder lockere Teile. Die
+    Wandhalterung sollte stabil sein, das Ger\xE4t gerade sitzen und ohne ungew\xF6hnliche
+    Vibrationen oder Luftundichtigkeiten arbeiten."
+  - "Die Frontabdeckung \xF6ffnet den Zugang zu den Luftfiltern. Diese entfernen
+    Staub und Partikel aus der Raumluft, bevor sie zur K\xFChlspirale gelangt. Saubere
+    Filter sind wichtig f\xFCr gute Luftqualit\xE4t und hohe Effizienz."
+  - "\xD6ffnen Sie die Frontklappe vorsichtig und nehmen Sie die Filter heraus. Pr\xFCfen
+    Sie auf Staub, Verf\xE4rbungen oder Schimmel. Reinigen Sie die Filter regelm\xE4\xDFig
+    und tauschen Sie sie aus, wenn sie abgenutzt sind."
+  - "Die untere Luftauslassklappe gibt die gek\xFChlte oder erw\xE4rmte Luft in den
+    Raum ab. Sie \xF6ffnet sich automatisch beim Einschalten, manche Modelle erlauben
+    zus\xE4tzliche Richtungsanpassungen."
+  - "Achten Sie darauf, dass die Klappe leichtg\xE4ngig \xF6ffnet und schlie\xDFt.
+    Kontrollieren Sie Scharniere sowie den Luftauslass auf Staub oder Blockaden.
+    Bei schwachem oder lautem Luftstrom kann eine innere Reinigung n\xF6tig sein."
+  - "Innen- und Au\xDFeneinheit arbeiten zusammen, um das ganze Jahr \xFCber f\xFCr
+    ein angenehmes Raumklima zu sorgen."
+  - "Im K\xFChlbetrieb nimmt die Inneneinheit W\xE4rme aus dem Raum auf und gibt
+    sie \xFCber die Au\xDFeneinheit an die Au\xDFenluft ab."
+  - "Im Heizbetrieb entzieht die Au\xDFeneinheit der Au\xDFenluft W\xE4rme und transportiert
+    sie in den Innenraum."
+  - "Ein smartes Thermostat koordiniert den gesamten Prozess, indem es die Raumtemperatur
+    \xFCberwacht und Steuersignale zum Heizen oder K\xFChlen sendet."
+  - "Es sorgt f\xFCr einen effizienten Betrieb, indem es das System an Nutzerpr\xE4ferenzen,
+    Zeitpl\xE4ne oder aktuelle Wetterdaten anpasst. Gemeinsam halten Au\xDFenger\xE4t,
+    Innenger\xE4t und Thermostat das ganze Jahr \xFCber ein angenehmes Raumklima
+    und optimieren den Energieverbrauch."
+  dialogues_SK:
+  - "Najsk\xF4r vyh\u013Eadajte rovn\xE9 plochy v miestnosti a po\u010Dkajte, k\xFDm
+    sa na obrazovke na\u010D\xEDtaj\xFA a zobrazia zelen\xE9 plochy. Potom dotykom
+    ozna\u010Dte povrch, na ktorom chcete zobrazi\u0165 realitu."
+  - "Model m\xF4\u017Eete pres\xFAva\u0165, ot\xE1\u010Da\u0165 a \u0161k\xE1lova\u0165
+    pomocou dotykov\xFDch gest. Po dokon\u010Den\xED \xFAprav, kliknite na prep\xEDna\u010D
+    \u201CManipul\xE1cia s modelom\u201D, \u010D\xEDm deaktivujete pohyb a uzamknete
+    syst\xE9m na mieste. Manipul\xE1ciu m\xF4\u017Eete nesk\xF4r op\xE4\u0165 zapn\xFA\u0165
+    na pres\xFAvanie modelu."
+  - "V tejto aplik\xE1cii roz\u0161\xEDrenej reality bud\xFA pou\u017E\xEDvatelia
+    postupne sprev\xE1dzan\xED pri procese kontroly syst\xE9mu tepeln\xE9ho \u010Derpadla
+    vzduch-vzduch v obytn\xFDch budov\xE1ch. Aplik\xE1cia predstavuje interakt\xEDvne
+    3D modely pre podporu v\xFDuky a praktick\xFA vizualiz\xE1ciu hlavn\xFDch komponentov
+    syst\xE9mu a ich funkci\xED."
+  - "Budete krok za krokom sprev\xE1dzan\xFD in\u0161pekciou a \xFAdr\u017Ebou k\u013E\xFA\u010Dov\xFDch
+    komponentov syst\xE9mu. Za\u010Dnime s vonkaj\u0161ou jednotkou tepeln\xE9ho
+    \u010Derpadla."
+  - "Vonkaj\u0161\xED pl\xE1\u0161\u0165 uzatv\xE1ra a chr\xE1ni v\u0161etky vn\xFAtorn\xE9
+    \u010Dasti vonkaj\u0161ej jednotky. Chr\xE1ni syst\xE9m pred da\u017E\u010Fom,
+    prachom, n\xE1razmi a teplotn\xFDmi v\xFDkyvmi. Poskytuje tie\u017E kon\u0161truk\u010Dn\xFA
+    oporu pre mont\xE1\u017E a manipul\xE1ciu."
+  - "Po\u010Das kontroly by mal pou\u017E\xEDvate\u013E h\u013Eada\u0165 zn\xE1mky
+    fyzick\xE9ho po\u0161kodenia, ako s\xFA prelia\u010Diny, kor\xF3zia alebo ch\xFDbaj\xFAce
+    skrutky. Panely by mali by\u0165 spr\xE1vne vyrovnan\xE9 a dobre upevnen\xE9.
+    Ak\xE1ko\u013Evek deform\xE1cia alebo hrdza m\xF4\u017Ee ohrozi\u0165 ochranu
+    a ventil\xE1ciu."
+  - "Ochrann\xE1 mrie\u017Eka zakr\xFDva oblas\u0165 okolo ventil\xE1tora a z\xE1rove\u0148
+    umo\u017E\u0148uje pr\xFAdenie vzduchu cez jednotku. Zabra\u0148uje vniknutiu
+    cudz\xEDch predmetov, l\xEDstia alebo \u017Eivo\u010D\xEDchov a po\u0161kodeniu
+    vn\xFAtorn\xFDch komponentov. Udr\u017Eiavanie vo\u013En\xE9ho pr\xFAdenia vzduchu
+    cez tento priestor je k\u013E\xFA\u010Dov\xE9 pre v\xFDmenu tepla."
+  - "Skontrolujte, \u010Di mrie\u017Eka nie je prasknut\xE1, zdeformovan\xE1 alebo
+    \u010Di nie s\xFA jej otvory upchat\xE9 nahromaden\xFDmi ne\u010Distotami. Uistite
+    sa, \u017Ee je bezpe\u010Dne upevnen\xE1 a nebr\xE1ni ot\xE1\u010Daniu lopatiek
+    ventil\xE1tora. Na obnovenie plnej \xFA\u010Dinnosti pr\xFAdenia vzduchu m\xF4\u017Ee
+    by\u0165 potrebn\xE9 jej vy\u010Distenie."
+  - "Vrtu\u013Eov\xFD ventil\xE1tor nas\xE1va vzduch cez v\xFDmenn\xEDk tepla, aby
+    odoberal teplo z chladiva. Hr\xE1 d\xF4le\u017Eit\xFA \xFAlohu pri udr\u017Eiavan\xED
+    chladiaceho v\xFDkonu jednotky. Ventil\xE1tor sa mus\xED vo\u013Ene ot\xE1\u010Da\u0165
+    pri st\xE1lych ot\xE1\u010Dkach, aby bola zabezpe\u010Den\xE1 efekt\xEDvna prev\xE1dzka."
+  - "Pou\u017E\xEDvate\u013E by mal skontrolova\u0165 lopatky ventil\xE1tora, \u010Di
+    nie s\xFA prasknut\xE9, ohnut\xE9 alebo nevyv\xE1\u017Een\xE9. Opatrne rozto\u010Dte
+    ventil\xE1tor, aby ste sa uistili, \u017Ee sa ot\xE1\u010Da plynule bez odporu
+    alebo hluku. Ak\xE9ko\u013Evek vidite\u013En\xE9 po\u0161kodenie m\xF4\u017Ee
+    zn\xED\u017Ei\u0165 prietok vzduchu alebo vies\u0165 k pre\u0165a\u017Eeniu motora."
+  - "Motor ventil\xE1tora poh\xE1\u0148a vrtu\u013Eu, ktor\xE1 po\u010Das prev\xE1dzky
+    poh\xE1\u0148a vzduch cez jednotku. Ide o elektromotor, ktor\xFD mus\xED spo\u013Eahlivo
+    fungova\u0165 vo vonkaj\u0161\xEDch podmienkach. Je pripojen\xFD k riadiacemu
+    syst\xE9mu a reaguje na po\u017Eiadavky chladenia."
+  - "Vizu\xE1lne skontrolujte motor, \u010Di nie je hrdzav\xFD, \u010Di nem\xE1 stopy
+    po sp\xE1len\xED alebo \u010Di nedo\u0161lo k jeho uvo\u013Eneniu. Skontrolujte
+    elektrick\xE9 svorky, \u010Di nie s\xFA skorodovan\xE9 alebo \u010Di nemaj\xFA
+    po\u0161koden\xE9 vodi\u010De. Po\u010Das testovania m\xF4\u017Ee nezvy\u010Dajn\xFD
+    hluk alebo teplo nazna\u010Dova\u0165 poruchu alebo opotrebenie."
+  - "Cievka v\xFDmenn\xEDka tepla pren\xE1\u0161a teplo z chladiva do vonkaj\u0161ieho
+    vzduchu. Sklad\xE1 sa z kovov\xFDch lamiel a r\xFArok, ktor\xE9 umo\u017E\u0148uj\xFA
+    efekt\xEDvnu tepeln\xFA v\xFDmenu. \u010Cist\xFD prietok vzduchu ponad povrch
+    je nevyhnutn\xFD pre v\xFDkon syst\xE9mu."
+  - "Skontrolujte, \u010Di na cievke nie s\xFA ne\u010Distoty, prach alebo ohnut\xE9
+    lamely, ktor\xE9 by mohli blokova\u0165 pr\xFAdenie vzduchu. Ak sa na cievke
+    nach\xE1dzaj\xFA usadeniny, pou\u017Eite kefu alebo \u010Disti\u010D na cievky.
+    Skontrolujte tie\u017E, \u010Di v okol\xED r\xFArok nie s\xFA zn\xE1mky kor\xF3zie
+    alebo \xFAniku chladiva."
+  - "Kompresor zabezpe\u010Duje obeh chladiva a potrebn\xFD tlak v syst\xE9me. Je
+    pova\u017Eovan\xFD za srdce tepeln\xE9ho \u010Derpadla, ktor\xE9 umo\u017E\u0148uje
+    priebeh vykurovacieho a chladiacieho cyklu. Kompresor premie\u0148a n\xEDzkotlakov\xFD
+    plyn na vysokotlakov\xFA paru."
+  - "Po\u010D\xFAvajte, \u010Di zariadenie po\u010Das prev\xE1dzky nevyd\xE1va hlasn\xE9
+    alebo nepravideln\xE9 zvuky. Dotknite sa krytu, aby ste skontrolovali, \u010Di
+    nevibruje nadmerne alebo nie je prehriaty. Skontrolujte, \u010Di je hrub\xE1
+    \u010Dierna v\xFDtla\u010Dn\xE1 hadica bezpe\u010Dne upevnen\xE1 a \u010Di nie
+    je opotrebovan\xE1 izol\xE1cia."
+  - "Kondenz\xE1tor uklad\xE1 a uvo\u013E\u0148uje elektrick\xFA energiu na spustenie
+    a chod kompresora a motora ventil\xE1tora. Poskytuje podporu pri sp\xFA\u0161\u0165an\xED
+    a stabilizuje nap\xE4tie po\u010Das prev\xE1dzky. Funk\u010Dn\xFD kondenz\xE1tor
+    je nevyhnutn\xFD pre konzistentn\xFD v\xFDkon syst\xE9mu."
+  - "Skontrolujte, \u010Di nie je kondenz\xE1tor vydut\xFD, \u010Di z neho neunik\xE1
+    olej alebo \u010Di nedo\u0161lo k zmene farby \u2013 to s\xFA pr\xEDznaky poruchy
+    kondenz\xE1tora. Uistite sa, \u017Ee svorky s\xFA pevne utiahnut\xE9 a nie s\xFA
+    skorodovan\xE9. Testovanie multimetrom m\xF4\u017Ee potvrdi\u0165 spr\xE1vne
+    hodnoty kapacity."
+  - "Vodi\u010De a r\xFArky sp\xE1jaj\xFA k\u013E\xFA\u010Dov\xE9 elektrick\xE9 a
+    chladiace komponenty vo vonkaj\u0161ej jednotke. Hrub\xE1 \u010Dierna r\xFArka
+    z kompresora vedie vysokotlakov\xE9 chladivo. Men\u0161ie vodi\u010De a r\xFArky
+    sp\xE1jaj\xFA kondenz\xE1tor, motor a \u010Fal\u0161ie prvky."
+  - "Skontrolujte v\u0161etky vidite\u013En\xE9 vodi\u010De, \u010Di nie s\xFA sp\xE1len\xE9,
+    prerezan\xE9 alebo \u010Di nie s\xFA uvo\u013Enen\xE9 konektory. Skontrolujte,
+    \u010Di r\xFArky nie s\xFA zalomen\xE9, prasknut\xE9 alebo \u010Di nie s\xFA
+    na nich zn\xE1mky \xFAniku chladiva. Uistite sa, \u017Ee vedenie k\xE1blov nie
+    je stla\u010Den\xE9, ani v kontakte s hor\xFAcimi povrchmi."
+  - "Tieto vonkaj\u0161ie k\xE1ble zabezpe\u010Duj\xFA eletrick\xE9 nap\xE1janie
+    a dod\xE1vaj\xFA riadiace sign\xE1ly do vonkaj\u0161ej jednotky. \u010Cierne
+    vodi\u010De zvy\u010Dajne zabezpe\u010Duj\xFA elektrick\xE9 nap\xE1janie, zatia\u013E
+    \u010Do modr\xFD vodi\u010D m\xF4\u017Ee sl\xFA\u017Ei\u0165 na komunik\xE1ciu
+    alebo uzemnenie. Na jednotku s\xFA pripojen\xE9 cez vstupy odoln\xE9 vo\u010Di
+    poveternostn\xFDm vplyvom."
+  - "Uistite sa, \u017Ee v\u0161etky k\xE1ble s\xFA bezpe\u010Dne pripojen\xE9 a
+    izol\xE1cia nie je po\u0161koden\xE1. Skontrolujte, \u010Di na vstupn\xFDch miestach
+    nie s\xFA zn\xE1mky opotrebenia, roztavenia alebo vniknutia vody. Spr\xE1vne
+    utesnenie predch\xE1dza elektrick\xFDm rizik\xE1m a poruch\xE1m syst\xE9mu."
+  - "Teraz prejdeme od vonkaj\u0161ej jednotky k vizualiz\xE1cii vn\xFAtornej jednotky
+    syst\xE9mu tepeln\xE9ho \u010Derpadla vzduch-vzduch. T\xE1to s\xFA\u010Das\u0165
+    je nain\u0161talovan\xE1 vo vn\xFAtri budovy a zodpoved\xE1 za cirkul\xE1ciu
+    klimatizovan\xE9ho vzduchu v miestnosti."
+  - "V \u010Fal\u0161\xEDch krokoch bud\xFA pou\u017E\xEDvatelia sprev\xE1dzan\xED
+    pri procese kontroly a \xFAdr\u017Eby k\u013E\xFA\u010Dov\xFDch prvkov vn\xFAtornej
+    jednotky, vr\xE1tane vonkaj\u0161ieho krytu, vzduchov\xFDch filtrov a klapky
+    v\xFDstupu vzduchu."
+  - "Vonkaj\u0161\xED kryt chr\xE1ni pred prachom a po\u0161koden\xEDm v\u0161etky
+    vn\xFAtorn\xE9 komponenty vn\xFAtornej klimatiza\u010Dnej jednotky \u2013 elektroniku,
+    filtre, ventil\xE1tor a v\xFDparn\xEDk. Dod\xE1va tie\u017E celkov\xFD dizajn
+    a vonkaj\u0161\xED vzh\u013Ead vn\xFAtornej in\u0161tal\xE1cii."
+  - "Skontrolujte, \u010Di na kryte nie s\xFA praskliny, \u0161kvrny alebo uvo\u013Enen\xE9
+    panely. Uistite sa, \u017Ee jednotka je spr\xE1vne pripevnen\xE1 na stenu a je
+    vyrovnan\xE1. Skontrolujte, \u010Di okolo okrajov nevznikaj\xFA nezvy\u010Dajn\xE9
+    vibr\xE1cie alebo \xFAniky vzduchu."
+  - "Predn\xFD panel sa otv\xE1ra a odkr\xFDva vzduchov\xE9 filtre, ktor\xE9 zachyt\xE1vaj\xFA
+    prach a \u010Dastice z pr\xFAdiaceho vzduchu v miestnosti. \u010Cist\xFD vzduch
+    prech\xE1dza do chladiacej \u0161pir\xE1ly, kde cirkuluje. Udr\u017Eiavanie \u010Dist\xFDch
+    filtrov je nevyhnutn\xE9 pre zdrav\xFD vzduch v interi\xE9ri a efekt\xEDvnos\u0165
+    syst\xE9mu."
+  - "Opatrne otvorte predn\xFD panel a vyberte filtre. Skontrolujte, \u010Di sa na
+    nich nenach\xE1dza prach, nevyskytuj\xFA ples\u0148ov\xE9 \u0161kvrny alebo nedo\u0161lo
+    k zmene farby. Filtre by sa mali pravidelne \u010Disti\u0165 a vymie\u0148a\u0165,
+    ak s\xFA vidite\u013Ene opotrebovan\xE9 alebo po\u0161koden\xE9."
+  - "Spodn\xE1 klapka sl\xFA\u017Ei ako v\xFDstup vzduchu, cez ktor\xFD sa do miestnosti
+    uvo\u013E\u0148uje ochladen\xFD alebo ohriaty vzduch. Otv\xE1ra sa automaticky
+    pri zapnut\xED jednotky a sp\xFA\u0161\u0165a pr\xFAd vzduchu. Niektor\xE9 modely
+    umo\u017E\u0148uj\xFA nastavi\u0165 smer a uhol pr\xFAdenia vzduchu."
+  - "Uistite sa, \u017Ee klapka sa otv\xE1ra a zatv\xE1ra plynule bez odporu. Skontrolujte
+    p\xE1nty a skontrolujte, \u010Di nie je vzduchov\xFD otvor zanesen\xFD prachom
+    alebo zablokovan\xFD. Ak je pr\xFAdenie vzduchu slab\xE9 alebo hlu\u010Dn\xE9,
+    m\xF4\u017Ee by\u0165 potrebn\xE9 jeho vy\u010Distenie."
+  - "Vn\xFAtorn\xE1 a vonkaj\u0161ia jednotka tepeln\xE9ho \u010Derpadla spolupracuj\xFA
+    na regul\xE1cii vn\xFAtornej teploty po\u010Das cel\xE9ho roka."
+  - "V re\u017Eime chladenia, typicky po\u010Das leta, vn\xFAtorn\xE1 jednotka absorbuje
+    teplo z miestnosti a pren\xE1\u0161a ho do vonkaj\u0161ej jednotky, ktor\xE1
+    ho uvo\u013E\u0148uje do vonkaj\u0161ieho vzduchu."
+  - "V re\u017Eime vykurovania, po\u010Das zimy, je proces opa\u010Dn\xFD \u2013
+    vonkaj\u0161ia jednotka odober\xE1 teplo z vonkaj\u0161ieho vzduchu a dod\xE1va
+    ho do interi\xE9ru prostredn\xEDctvom vn\xFAtornej jednotky."
+  - "Inteligentn\xFD termostat koordinuje cel\xFD tento proces t\xFDm, \u017Ee monitoruje
+    vn\xFAtornu teplotu a vysiela sign\xE1ly na ovl\xE1danie vykurovania alebo chladenia."
+  - "Zabezpe\u010Duje efekt\xEDvnu prev\xE1dzku t\xFDm, \u017Ee prisp\xF4sobuje syst\xE9m
+    preferenci\xE1m pou\u017E\xEDvate\u013Eov, \u010Dasov\xFDm pl\xE1nom alebo \xFAdajom
+    o po\u010Das\xED v re\xE1lnom \u010Dase. Vonkaj\u0161ia jednotka, vn\xFAtorn\xE1
+    jednotka a termostat spolo\u010Dne udr\u017Eiavaj\xFA komfort a optimalizuj\xFA
+    spotrebu energie po cel\xFD rok."
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
